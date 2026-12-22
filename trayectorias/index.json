@@ -5,24 +5,50 @@
    "net": "2026-12-23T01:45:00Z",
    "rocket": "Electron",
    "grade": "estimated",
-   "file": "599ba2df-7483-4b2f-a083-2b5ddc06e069.json"
+   "file": "599ba2df-7483-4b2f-a083-2b5ddc06e069.json",
+   "hash": "4e1ae61cacf0ee72"
   },
   "3cdb9dee-b5cb-406c-bbd1-06a219930fb7": {
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
    "net": "2026-12-23T20:02:00Z",
    "rocket": "Falcon 9 Block 5",
    "grade": "estimated",
-   "file": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7.json"
+   "file": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7.json",
+   "hash": "94357956d31e9ecc"
+  },
+  "fa12ae06-9a43-447b-836b-977e5a3fdc97": {
+   "name": "Smart Dragon 3 | Geely Constellation Group 07?",
+   "net": "2026-12-27T00:50:00Z",
+   "rocket": "Smart Dragon 3",
+   "grade": "rough",
+   "file": "fa12ae06-9a43-447b-836b-977e5a3fdc97.json",
+   "hash": "46b7b1f7c4e60d83"
+  },
+  "2827cda3-4066-4607-a3f5-2baac564cafd": {
+   "name": "Long March 12 | SatNet LEO Group TBD?",
+   "net": "2026-12-28T20:00:00Z",
+   "rocket": "Long March 12",
+   "grade": "rough",
+   "file": "2827cda3-4066-4607-a3f5-2baac564cafd.json",
+   "hash": "1271987f8fbc610c"
   },
   "935c53f8-218c-425f-9644-6d083e9aa2fc": {
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
    "net": "2026-12-30T18:21:00Z",
    "rocket": "Falcon 9 Block 5",
    "grade": "estimated",
-   "file": "935c53f8-218c-425f-9644-6d083e9aa2fc.json"
+   "file": "935c53f8-218c-425f-9644-6d083e9aa2fc.json",
+   "hash": "9afe5eff645089c9"
   }
  },
  "missing": {
+  "82949491-5117-4e7c-8d48-10304d2868ca": {
+   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+   "net": "2026-12-22T21:00:00Z",
+   "rocket": "Soyuz 2.1b Fregat",
+   "reason": "no se sabe la inclinacion de la orbita",
+   "sheet": true
+  },
   "113d7d42-1e9d-4431-87a7-ccdf61580f4e": {
    "name": "Long March 2C | Unknown Payload",
    "net": "2026-12-24T14:25:00Z",
@@ -48,7 +74,7 @@
    "name": "Smart Dragon 3 | Geely Constellation Group 07?",
    "net": "2026-12-27T00:50:00Z",
    "rocket": "Smart Dragon 3",
-   "reason": "no se sabe la inclinacion de la orbita",
+   "reason": "solo tiene ficha automatica",
    "sheet": false
   },
   "0825dab9-0f0f-4855-818e-3e88038d5799": {
@@ -62,7 +88,7 @@
    "name": "Long March 12 | SatNet LEO Group TBD?",
    "net": "2026-12-28T20:00:00Z",
    "rocket": "Long March 12",
-   "reason": "no se sabe la inclinacion de la orbita",
+   "reason": "solo tiene ficha automatica",
    "sheet": false
   },
   "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49": {

@@ -8,7 +8,7 @@
  "source": "SatFleet simulator (not telemetry)",
  "sheet": "Falcon 9 Block 5",
  "notes": [],
- "inputHash": "e2f11c478697fce2",
+ "inputHash": "9afe5eff645089c9",
  "launchSite": {
   "name": "Space Launch Complex 4E",
   "locationName": "Vandenberg SFB, CA, USA",
@@ -49,6 +49,11 @@
    "id": "fairing_sep",
    "t": 176,
    "label": "Fairing Sep"
+  },
+  {
+   "id": "entry_burn_start",
+   "t": 364,
+   "label": "Entry Burn"
   },
   {
    "id": "landing",
