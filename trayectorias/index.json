@@ -2,11 +2,13 @@
  "launches": {
   "599ba2df-7483-4b2f-a083-2b5ddc06e069": {
    "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
-   "net": "2026-12-23T01:45:00Z",
+   "net": "2026-12-23T04:45:00Z",
    "rocket": "Electron",
    "grade": "estimated",
    "file": "599ba2df-7483-4b2f-a083-2b5ddc06e069.json",
-   "hash": "4e1ae61cacf0ee72"
+   "hash": "857f9567ec2296fb",
+   "image": "599ba2df-7483-4b2f-a083-2b5ddc06e069.jpg",
+   "imageHash": "621fa56ab8920c36"
   },
   "3cdb9dee-b5cb-406c-bbd1-06a219930fb7": {
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -14,7 +16,9 @@
    "rocket": "Falcon 9 Block 5",
    "grade": "estimated",
    "file": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7.json",
-   "hash": "94357956d31e9ecc"
+   "hash": "94357956d31e9ecc",
+   "image": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7.jpg",
+   "imageHash": "6687cbbe09bac428"
   },
   "fa12ae06-9a43-447b-836b-977e5a3fdc97": {
    "name": "Smart Dragon 3 | Geely Constellation Group 07?",
@@ -22,7 +26,9 @@
    "rocket": "Smart Dragon 3",
    "grade": "rough",
    "file": "fa12ae06-9a43-447b-836b-977e5a3fdc97.json",
-   "hash": "46b7b1f7c4e60d83"
+   "hash": "46b7b1f7c4e60d83",
+   "image": "fa12ae06-9a43-447b-836b-977e5a3fdc97.jpg",
+   "imageHash": "1878a461427734ba"
   },
   "2827cda3-4066-4607-a3f5-2baac564cafd": {
    "name": "Long March 12 | SatNet LEO Group TBD?",
@@ -30,7 +36,9 @@
    "rocket": "Long March 12",
    "grade": "rough",
    "file": "2827cda3-4066-4607-a3f5-2baac564cafd.json",
-   "hash": "1271987f8fbc610c"
+   "hash": "1271987f8fbc610c",
+   "image": "2827cda3-4066-4607-a3f5-2baac564cafd.jpg",
+   "imageHash": "4943033ad6300384"
   },
   "935c53f8-218c-425f-9644-6d083e9aa2fc": {
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
@@ -38,7 +46,9 @@
    "rocket": "Falcon 9 Block 5",
    "grade": "estimated",
    "file": "935c53f8-218c-425f-9644-6d083e9aa2fc.json",
-   "hash": "9afe5eff645089c9"
+   "hash": "9afe5eff645089c9",
+   "image": "935c53f8-218c-425f-9644-6d083e9aa2fc.jpg",
+   "imageHash": "aad47090041230e6"
   }
  },
  "missing": {
