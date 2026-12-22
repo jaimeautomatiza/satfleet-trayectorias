@@ -20,7 +20,7 @@ from volar import volar                                        # noqa: E402
 try: from imagen import dibujar                                # noqa: E402
 except ImportError: dibujar = None                             # sin Pillow no hay imagen, pero todo lo demas funciona
 
-SAL = os.path.join(RAIZ, 'trayectorias'); VERSION = 2; DIBUJO = 1; DIAS = 14
+SAL = os.path.join(RAIZ, 'trayectorias'); VERSION = 2; DIBUJO = 2; DIAS = 14
 SIN_AUTOMATICA = ('starship', 'haste', 'new shepard')          # no son un vuelo normal de dos etapas a orbita
 leer = lambda p, d=None: json.load(open(p, encoding='utf-8')) if os.path.exists(p) else d
 
