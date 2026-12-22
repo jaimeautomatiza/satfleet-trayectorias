@@ -18,7 +18,7 @@ from orbita import orbita                                      # noqa: E402
 from spacedevs import pedir, tiempos, aterrizaje               # noqa: E402
 from volar import volar                                        # noqa: E402
 
-SAL = os.path.join(RAIZ, 'trayectorias'); VERSION = 1; DIAS = 14
+SAL = os.path.join(RAIZ, 'trayectorias'); VERSION = 2; DIAS = 14
 SIN_AUTOMATICA = ('starship', 'haste', 'new shepard')          # no son un vuelo normal de dos etapas a orbita
 leer = lambda p, d=None: json.load(open(p, encoding='utf-8')) if os.path.exists(p) else d
 
@@ -90,8 +90,8 @@ def empaquetar(l, p, r, firma):
     if r['vuelve'] is not None:
         pon(r['vuelve'], sorted({m + 2, T['land1'], *np.arange(m + 10, T['land0'], 10), *np.arange(T['land0'], T['land1'], 3)}),
             lambda t: 'booster_landing' if t >= T['land0'] else 'booster_entry' if t >= T['entry0'] else 'booster_boostback')
-    ev = [dict(id=i, t=round(T[k]), label=e) for k, i, e in (('maxq', 'max_q', 'Max-Q'), ('srb', 'booster_sep', 'Booster Sep'), ('meco', 'meco', 'MECO'), ('sep', 'stage_sep', 'Stage Sep'), ('ses1', 'ses1', 'SES-1'),
-          ('fairing', 'fairing_sep', 'Fairing Sep'), ('land1', 'landing', 'Landing'), ('seco1', 'seco1', 'SECO-1'), ('ses2', 'ses2', 'SES-2')) if k in T]
+    ev = [dict(id=i, t=round(T[k]), label=e) for k, i, e in (('maxq', 'max_q', 'Max-Q'), ('srb', 'srb_sep', 'Booster Sep'), ('meco', 'meco', 'MECO'), ('sep', 'stage_sep', 'Stage Sep'), ('ses1', 'ses1', 'SES-1'),
+          ('fairing', 'fairing_sep', 'Fairing Sep'), ('entry0', 'entry_burn_start', 'Entry Burn'), ('land1', 'landing', 'Landing'), ('seco1', 'seco1', 'SECO-1'), ('ses2', 'ses2', 'SES-2')) if k in T]
     return dict(profileId=l['id'], launchId=l['id'], version=1, name=l['name'], vehicle=p['cohete'], grade=p['grado'], source='SatFleet simulator (not telemetry)', sheet=p['ficha'], notes=p['avisos'], inputHash=firma,
                 launchSite=dict(name=p['pad'], locationName=p['base'], lat=lat0, lon=lon0), targetOrbit=dict(inclinationDeg=round(r['inc'], 2), headingDeg=round(r['rumbo'], 1)),
                 events=[dict(id='liftoff', t=0, label='Liftoff')] + sorted(ev, key=lambda e: e['t']), anchorPoints=P)
@@ -117,7 +117,7 @@ def main():
                 if por: raise ValueError(por)
                 guardar(arch, empaquetar(l, p, r, firma)); print('NUEVA', l['name'], p['grado'], flush=True)
             else: print('IGUAL', l['name'], flush=True)
-            nuevo[i] = dict(base, rocket=coh, grade=p['grado'], file=i + '.json')
+            nuevo[i] = dict(base, rocket=coh, grade=p['grado'], file=i + '.json', hash=firma)
             if p['grado'] == 'rough': falta[i] = dict(base, rocket=coh, reason='solo tiene ficha automatica', sheet=False)
         except Exception as e:                                  # un vuelo raro no puede parar a los demas
             if hasattr(signal, 'SIGALRM'): signal.alarm(0)

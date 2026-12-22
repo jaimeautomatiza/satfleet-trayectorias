@@ -22,6 +22,11 @@ def orbita(nombre, orbita_abrev, lat, base):
         inc, sur = 51.64, False
     elif re.search(r'shenzhou|tianzhou|mengzhou', n): inc, sur = 41.5, False
     elif re.search(r'amazon leo|kuiper', n): inc, sur, ins, apo = 51.9, False, 200., 465.
+    elif re.search(r'satnet|guowang', n):
+        # Larga Marcha 12 y 8A -> 50 grados; 5B y 6A -> 86,5 (asi han ido los grupos anteriores)
+        inc = 50. if re.search(r'long march (12|8)', n) else 86.5
+        sur = True; av.append('inclinacion de los grupos anteriores')
+    elif re.search(r'geely|geesat', n): inc, sur, apo = 50., True, 600.; av.append('inclinacion de los grupos anteriores')
     elif 'oneweb' in n: inc, sur = 87.9, polar_sur
     elif o == 'SSO': inc, sur, apo = 97.6, polar_sur, 500.
     elif o == 'PO': inc, sur, apo = 90., polar_sur, 500.; av.append('inclinacion polar supuesta')
