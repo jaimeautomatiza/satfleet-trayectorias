@@ -1,0 +1,1718 @@
+{
+ "profileId": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+ "launchId": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+ "version": 1,
+ "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+ "vehicle": "Falcon 9 Block 5",
+ "grade": "estimated",
+ "source": "SatFleet simulator (not telemetry)",
+ "sheet": "Falcon 9 Block 5",
+ "notes": [],
+ "inputHash": "e2f11c478697fce2",
+ "launchSite": {
+  "name": "Space Launch Complex 4E",
+  "locationName": "Vandenberg SFB, CA, USA",
+  "lat": 34.632,
+  "lon": -120.611
+ },
+ "targetOrbit": {
+  "inclinationDeg": 70.0,
+  "headingDeg": 157.2
+ },
+ "events": [
+  {
+   "id": "liftoff",
+   "t": 0,
+   "label": "Liftoff"
+  },
+  {
+   "id": "max_q",
+   "t": 68,
+   "label": "Max-Q"
+  },
+  {
+   "id": "meco",
+   "t": 150,
+   "label": "MECO"
+  },
+  {
+   "id": "stage_sep",
+   "t": 158,
+   "label": "Stage Sep"
+  },
+  {
+   "id": "ses1",
+   "t": 160,
+   "label": "SES-1"
+  },
+  {
+   "id": "fairing_sep",
+   "t": 176,
+   "label": "Fairing Sep"
+  },
+  {
+   "id": "landing",
+   "t": 503,
+   "label": "Landing"
+  },
+  {
+   "id": "seco1",
+   "t": 524,
+   "label": "SECO-1"
+  },
+  {
+   "id": "ses2",
+   "t": 3181,
+   "label": "SES-2"
+  }
+ ],
+ "anchorPoints": [
+  {
+   "t": 0.0,
+   "latOffsetDeg": 0.0,
+   "lonOffsetDeg": -0.0,
+   "altKm": 0.05,
+   "speedKmh": 0,
+   "segment": "ascent_stage1",
+   "confidence": "estimated"
+  },
+  {
+   "t": 8.0,
+   "latOffsetDeg": 0.0,
+   "lonOffsetDeg": -0.0,
+   "altKm": 0.13,
+   "speedKmh": 73,
+   "segment": "ascent_stage1",
+   "confidence": "estimated"
+  },
+  {
+   "t": 16.0,
+   "latOffsetDeg": -0.0,
+   "lonOffsetDeg": 0.0,
+   "altKm": 0.4,
+   "speedKmh": 173,
+   "segment": "ascent_stage1",
+   "confidence": "estimated"
+  },
+  {
+   "t": 24.0,
+   "latOffsetDeg": -0.0001,
+   "lonOffsetDeg": 0.0001,
+   "altKm": 0.92,
+   "speedKmh": 303,
+   "segment": "ascent_stage1",
+   "confidence": "estimated"
+  },
+  {
+   "t": 32.0,
+   "latOffsetDeg": -0.0006,
+   "lonOffsetDeg": 0.0003,
+   "altKm": 1.76,
+   "speedKmh": 461,
+   "segment": "ascent_stage1",
+   "confidence": "estimated"
+  },
+  {
+   "t": 40.0,
+   "latOffsetDeg": -0.0019,
+   "lonOffsetDeg": 0.0009,
+   "altKm": 2.97,
+   "speedKmh": 642,
+   "segment": "ascent_stage1",
+   "confidence": "estimated"
+  },
+  {
+   "t": 48.0,
+   "latOffsetDeg": -0.0045,
+   "lonOffsetDeg": 0.0022,
+   "altKm": 4.59,
+   "speedKmh": 849,
+   "segment": "ascent_stage1",
+   "confidence": "estimated"
+  },
+  {
+   "t": 56.0,
+   "latOffsetDeg": -0.0089,
+   "lonOffsetDeg": 0.0044,
+   "altKm": 6.51,
+   "speedKmh": 942,
+   "segment": "ascent_stage1",
+   "confidence": "estimated"
+  },
+  {
+   "t": 64.0,
+   "latOffsetDeg": -0.0154,
+   "lonOffsetDeg": 0.0076,
+   "altKm": 8.61,
+   "speedKmh": 1116,
+   "segment": "ascent_stage1",
+   "confidence": "estimated"
+  },
+  {
+   "t": 72.0,
+   "latOffsetDeg": -0.0256,
+   "lonOffsetDeg": 0.0127,
+   "altKm": 11.13,
+   "speedKmh": 1419,
+   "segment": "ascent_stage1",
+   "confidence": "estimated"
+  },
+  {
+   "t": 80.0,
+   "latOffsetDeg": -0.0409,
+   "lonOffsetDeg": 0.0204,
+   "altKm": 14.15,
+   "speedKmh": 1772,
+   "segment": "ascent_stage1",
+   "confidence": "estimated"
+  },
+  {
+   "t": 88.0,
+   "latOffsetDeg": -0.0625,
+   "lonOffsetDeg": 0.0313,
+   "altKm": 17.67,
+   "speedKmh": 2181,
+   "segment": "ascent_stage1",
+   "confidence": "estimated"
+  },
+  {
+   "t": 96.0,
+   "latOffsetDeg": -0.0917,
+   "lonOffsetDeg": 0.046,
+   "altKm": 21.72,
+   "speedKmh": 2653,
+   "segment": "ascent_stage1",
+   "confidence": "estimated"
+  },
+  {
+   "t": 104.0,
+   "latOffsetDeg": -0.1296,
+   "lonOffsetDeg": 0.0652,
+   "altKm": 26.3,
+   "speedKmh": 3191,
+   "segment": "ascent_stage1",
+   "confidence": "estimated"
+  },
+  {
+   "t": 112.0,
+   "latOffsetDeg": -0.1778,
+   "lonOffsetDeg": 0.0895,
+   "altKm": 31.42,
+   "speedKmh": 3800,
+   "segment": "ascent_stage1",
+   "confidence": "estimated"
+  },
+  {
+   "t": 120.0,
+   "latOffsetDeg": -0.2375,
+   "lonOffsetDeg": 0.1196,
+   "altKm": 37.1,
+   "speedKmh": 4487,
+   "segment": "ascent_stage1",
+   "confidence": "estimated"
+  },
+  {
+   "t": 128.0,
+   "latOffsetDeg": -0.3103,
+   "lonOffsetDeg": 0.1564,
+   "altKm": 43.38,
+   "speedKmh": 5260,
+   "segment": "ascent_stage1",
+   "confidence": "estimated"
+  },
+  {
+   "t": 136.0,
+   "latOffsetDeg": -0.3977,
+   "lonOffsetDeg": 0.2005,
+   "altKm": 50.27,
+   "speedKmh": 6132,
+   "segment": "ascent_stage1",
+   "confidence": "estimated"
+  },
+  {
+   "t": 144.0,
+   "latOffsetDeg": -0.5015,
+   "lonOffsetDeg": 0.2528,
+   "altKm": 57.83,
+   "speedKmh": 7089,
+   "segment": "ascent_stage1",
+   "confidence": "estimated"
+  },
+  {
+   "t": 150.0,
+   "latOffsetDeg": -0.5906,
+   "lonOffsetDeg": 0.2977,
+   "altKm": 63.93,
+   "speedKmh": 7814,
+   "segment": "ascent_stage1",
+   "confidence": "estimated"
+  },
+  {
+   "t": 152.0,
+   "latOffsetDeg": -0.6219,
+   "lonOffsetDeg": 0.3134,
+   "altKm": 66.0,
+   "speedKmh": 7781,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 162.0,
+   "latOffsetDeg": -0.7784,
+   "lonOffsetDeg": 0.3917,
+   "altKm": 75.84,
+   "speedKmh": 7682,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 174.0,
+   "latOffsetDeg": -0.9713,
+   "lonOffsetDeg": 0.4874,
+   "altKm": 86.74,
+   "speedKmh": 7843,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 186.0,
+   "latOffsetDeg": -1.1724,
+   "lonOffsetDeg": 0.5863,
+   "altKm": 96.79,
+   "speedKmh": 8038,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 198.0,
+   "latOffsetDeg": -1.3822,
+   "lonOffsetDeg": 0.6885,
+   "altKm": 106.01,
+   "speedKmh": 8260,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 210.0,
+   "latOffsetDeg": -1.601,
+   "lonOffsetDeg": 0.794,
+   "altKm": 114.42,
+   "speedKmh": 8509,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 222.0,
+   "latOffsetDeg": -1.8292,
+   "lonOffsetDeg": 0.9031,
+   "altKm": 122.04,
+   "speedKmh": 8785,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 234.0,
+   "latOffsetDeg": -2.0671,
+   "lonOffsetDeg": 1.0157,
+   "altKm": 128.88,
+   "speedKmh": 9085,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 246.0,
+   "latOffsetDeg": -2.3151,
+   "lonOffsetDeg": 1.132,
+   "altKm": 134.96,
+   "speedKmh": 9412,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 258.0,
+   "latOffsetDeg": -2.5737,
+   "lonOffsetDeg": 1.2521,
+   "altKm": 140.3,
+   "speedKmh": 9763,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 270.0,
+   "latOffsetDeg": -2.8433,
+   "lonOffsetDeg": 1.3762,
+   "altKm": 144.93,
+   "speedKmh": 10138,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 282.0,
+   "latOffsetDeg": -3.1244,
+   "lonOffsetDeg": 1.5043,
+   "altKm": 148.87,
+   "speedKmh": 10539,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 294.0,
+   "latOffsetDeg": -3.4176,
+   "lonOffsetDeg": 1.6366,
+   "altKm": 152.13,
+   "speedKmh": 10965,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 306.0,
+   "latOffsetDeg": -3.7234,
+   "lonOffsetDeg": 1.7732,
+   "altKm": 154.75,
+   "speedKmh": 11416,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 318.0,
+   "latOffsetDeg": -4.0424,
+   "lonOffsetDeg": 1.9143,
+   "altKm": 156.75,
+   "speedKmh": 11894,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 330.0,
+   "latOffsetDeg": -4.3753,
+   "lonOffsetDeg": 2.0601,
+   "altKm": 158.16,
+   "speedKmh": 12399,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 342.0,
+   "latOffsetDeg": -4.7229,
+   "lonOffsetDeg": 2.2108,
+   "altKm": 159.0,
+   "speedKmh": 12933,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 354.0,
+   "latOffsetDeg": -5.0859,
+   "lonOffsetDeg": 2.3665,
+   "altKm": 159.32,
+   "speedKmh": 13497,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 366.0,
+   "latOffsetDeg": -5.4651,
+   "lonOffsetDeg": 2.5275,
+   "altKm": 159.15,
+   "speedKmh": 14093,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 378.0,
+   "latOffsetDeg": -5.8616,
+   "lonOffsetDeg": 2.6941,
+   "altKm": 158.53,
+   "speedKmh": 14724,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 390.0,
+   "latOffsetDeg": -6.2763,
+   "lonOffsetDeg": 2.8664,
+   "altKm": 157.49,
+   "speedKmh": 15394,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 402.0,
+   "latOffsetDeg": -6.7104,
+   "lonOffsetDeg": 3.0448,
+   "altKm": 156.09,
+   "speedKmh": 16105,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 414.0,
+   "latOffsetDeg": -7.1652,
+   "lonOffsetDeg": 3.2296,
+   "altKm": 154.39,
+   "speedKmh": 16862,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 426.0,
+   "latOffsetDeg": -7.6421,
+   "lonOffsetDeg": 3.4212,
+   "altKm": 152.43,
+   "speedKmh": 17672,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 438.0,
+   "latOffsetDeg": -8.1428,
+   "lonOffsetDeg": 3.6201,
+   "altKm": 150.29,
+   "speedKmh": 18541,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 450.0,
+   "latOffsetDeg": -8.6691,
+   "lonOffsetDeg": 3.8266,
+   "altKm": 148.03,
+   "speedKmh": 19477,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 462.0,
+   "latOffsetDeg": -9.223,
+   "lonOffsetDeg": 4.0414,
+   "altKm": 145.75,
+   "speedKmh": 20492,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 474.0,
+   "latOffsetDeg": -9.8072,
+   "lonOffsetDeg": 4.2652,
+   "altKm": 143.54,
+   "speedKmh": 21601,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 486.0,
+   "latOffsetDeg": -10.4245,
+   "lonOffsetDeg": 4.4986,
+   "altKm": 141.52,
+   "speedKmh": 22821,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 498.0,
+   "latOffsetDeg": -11.0784,
+   "lonOffsetDeg": 4.7428,
+   "altKm": 139.81,
+   "speedKmh": 24178,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 510.0,
+   "latOffsetDeg": -11.7732,
+   "lonOffsetDeg": 4.9989,
+   "altKm": 138.58,
+   "speedKmh": 25706,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 522.0,
+   "latOffsetDeg": -12.5144,
+   "lonOffsetDeg": 5.2685,
+   "altKm": 138.01,
+   "speedKmh": 27454,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 524.0,
+   "latOffsetDeg": -12.6429,
+   "lonOffsetDeg": 5.3149,
+   "altKm": 138.0,
+   "speedKmh": 27772,
+   "segment": "stage2_insertion",
+   "confidence": "estimated"
+  },
+  {
+   "t": 554.0,
+   "latOffsetDeg": -14.584,
+   "lonOffsetDeg": 6.003,
+   "altKm": 138.06,
+   "speedKmh": 27772,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 614.0,
+   "latOffsetDeg": -18.4775,
+   "lonOffsetDeg": 7.3222,
+   "altKm": 138.54,
+   "speedKmh": 27770,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 674.0,
+   "latOffsetDeg": -22.3822,
+   "lonOffsetDeg": 8.5807,
+   "altKm": 139.52,
+   "speedKmh": 27765,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 734.0,
+   "latOffsetDeg": -26.2944,
+   "lonOffsetDeg": 9.7947,
+   "altKm": 140.99,
+   "speedKmh": 27759,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 794.0,
+   "latOffsetDeg": -30.2104,
+   "lonOffsetDeg": 10.9791,
+   "altKm": 142.96,
+   "speedKmh": 27751,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 854.0,
+   "latOffsetDeg": -34.1269,
+   "lonOffsetDeg": 12.1475,
+   "altKm": 145.41,
+   "speedKmh": 27740,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 914.0,
+   "latOffsetDeg": -38.0404,
+   "lonOffsetDeg": 13.3131,
+   "altKm": 148.35,
+   "speedKmh": 27727,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 974.0,
+   "latOffsetDeg": -41.9477,
+   "lonOffsetDeg": 14.4887,
+   "altKm": 151.74,
+   "speedKmh": 27712,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 1034.0,
+   "latOffsetDeg": -45.8456,
+   "lonOffsetDeg": 15.6878,
+   "altKm": 155.57,
+   "speedKmh": 27695,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 1094.0,
+   "latOffsetDeg": -49.7307,
+   "lonOffsetDeg": 16.9245,
+   "altKm": 159.81,
+   "speedKmh": 27677,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 1154.0,
+   "latOffsetDeg": -53.5993,
+   "lonOffsetDeg": 18.2141,
+   "altKm": 164.43,
+   "speedKmh": 27657,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 1214.0,
+   "latOffsetDeg": -57.4476,
+   "lonOffsetDeg": 19.5739,
+   "altKm": 169.39,
+   "speedKmh": 27635,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 1274.0,
+   "latOffsetDeg": -61.2712,
+   "lonOffsetDeg": 21.0241,
+   "altKm": 174.66,
+   "speedKmh": 27612,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 1334.0,
+   "latOffsetDeg": -65.0653,
+   "lonOffsetDeg": 22.5881,
+   "altKm": 180.19,
+   "speedKmh": 27587,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 1394.0,
+   "latOffsetDeg": -68.8239,
+   "lonOffsetDeg": 24.2944,
+   "altKm": 185.94,
+   "speedKmh": 27562,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 1454.0,
+   "latOffsetDeg": -72.5401,
+   "lonOffsetDeg": 26.1777,
+   "altKm": 191.86,
+   "speedKmh": 27536,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 1514.0,
+   "latOffsetDeg": -76.2051,
+   "lonOffsetDeg": 28.2815,
+   "altKm": 197.91,
+   "speedKmh": 27509,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 1574.0,
+   "latOffsetDeg": -79.8078,
+   "lonOffsetDeg": 30.6602,
+   "altKm": 204.03,
+   "speedKmh": 27483,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 1634.0,
+   "latOffsetDeg": -83.3336,
+   "lonOffsetDeg": 33.3837,
+   "altKm": 210.18,
+   "speedKmh": 27456,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 1694.0,
+   "latOffsetDeg": -86.7634,
+   "lonOffsetDeg": 36.5412,
+   "altKm": 216.31,
+   "speedKmh": 27429,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 1754.0,
+   "latOffsetDeg": -90.0711,
+   "lonOffsetDeg": 40.2478,
+   "altKm": 222.38,
+   "speedKmh": 27402,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 1814.0,
+   "latOffsetDeg": -93.2211,
+   "lonOffsetDeg": 44.6495,
+   "altKm": 228.33,
+   "speedKmh": 27376,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 1874.0,
+   "latOffsetDeg": -96.1643,
+   "lonOffsetDeg": 49.9266,
+   "altKm": 234.13,
+   "speedKmh": 27351,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 1934.0,
+   "latOffsetDeg": -98.8333,
+   "lonOffsetDeg": 56.2869,
+   "altKm": 239.74,
+   "speedKmh": 27326,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 1994.0,
+   "latOffsetDeg": -101.1384,
+   "lonOffsetDeg": 63.9336,
+   "altKm": 245.11,
+   "speedKmh": 27303,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 2054.0,
+   "latOffsetDeg": -102.9671,
+   "lonOffsetDeg": 72.988,
+   "altKm": 250.22,
+   "speedKmh": 27280,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 2114.0,
+   "latOffsetDeg": -104.195,
+   "lonOffsetDeg": 83.3576,
+   "altKm": 255.04,
+   "speedKmh": 27260,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 2174.0,
+   "latOffsetDeg": -104.7143,
+   "lonOffsetDeg": 94.6103,
+   "altKm": 259.53,
+   "speedKmh": 27240,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 2234.0,
+   "latOffsetDeg": -104.4733,
+   "lonOffsetDeg": 106.0018,
+   "altKm": 263.67,
+   "speedKmh": 27222,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 2294.0,
+   "latOffsetDeg": -103.5008,
+   "lonOffsetDeg": 116.7319,
+   "altKm": 267.46,
+   "speedKmh": 27206,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 2354.0,
+   "latOffsetDeg": -101.8925,
+   "lonOffsetDeg": 126.2491,
+   "altKm": 270.86,
+   "speedKmh": 27191,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 2414.0,
+   "latOffsetDeg": -99.7729,
+   "lonOffsetDeg": 134.3574,
+   "altKm": 273.88,
+   "speedKmh": 27179,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 2474.0,
+   "latOffsetDeg": -97.2617,
+   "lonOffsetDeg": 141.123,
+   "altKm": 276.49,
+   "speedKmh": 27168,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 2534.0,
+   "latOffsetDeg": -94.4574,
+   "lonOffsetDeg": 146.7332,
+   "altKm": 278.71,
+   "speedKmh": 27158,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 2594.0,
+   "latOffsetDeg": -91.4344,
+   "lonOffsetDeg": 151.3996,
+   "altKm": 280.53,
+   "speedKmh": 27151,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 2654.0,
+   "latOffsetDeg": -88.2476,
+   "lonOffsetDeg": 155.3132,
+   "altKm": 281.95,
+   "speedKmh": 27145,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 2714.0,
+   "latOffsetDeg": -84.9365,
+   "lonOffsetDeg": 158.6314,
+   "altKm": 282.99,
+   "speedKmh": 27141,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 2774.0,
+   "latOffsetDeg": -81.5296,
+   "lonOffsetDeg": 161.4788,
+   "altKm": 283.64,
+   "speedKmh": 27139,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 2834.0,
+   "latOffsetDeg": -78.048,
+   "lonOffsetDeg": 163.9526,
+   "altKm": 283.93,
+   "speedKmh": 27138,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 2894.0,
+   "latOffsetDeg": -74.5071,
+   "lonOffsetDeg": 166.1284,
+   "altKm": 283.87,
+   "speedKmh": 27139,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 2954.0,
+   "latOffsetDeg": -70.9186,
+   "lonOffsetDeg": 168.0652,
+   "altKm": 283.47,
+   "speedKmh": 27141,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 3014.0,
+   "latOffsetDeg": -67.2913,
+   "lonOffsetDeg": 169.8096,
+   "altKm": 282.75,
+   "speedKmh": 27144,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 3074.0,
+   "latOffsetDeg": -63.6322,
+   "lonOffsetDeg": 171.3987,
+   "altKm": 281.73,
+   "speedKmh": 27149,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 3134.0,
+   "latOffsetDeg": -59.9469,
+   "lonOffsetDeg": 172.8626,
+   "altKm": 280.44,
+   "speedKmh": 27155,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 3194.0,
+   "latOffsetDeg": -56.2355,
+   "lonOffsetDeg": 174.2279,
+   "altKm": 278.89,
+   "speedKmh": 27312,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 3254.0,
+   "latOffsetDeg": -52.4902,
+   "lonOffsetDeg": 175.5197,
+   "altKm": 277.33,
+   "speedKmh": 27319,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 3314.0,
+   "latOffsetDeg": -48.7305,
+   "lonOffsetDeg": 176.7486,
+   "altKm": 275.9,
+   "speedKmh": 27325,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 3374.0,
+   "latOffsetDeg": -44.9595,
+   "lonOffsetDeg": 177.9303,
+   "altKm": 274.62,
+   "speedKmh": 27331,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 3434.0,
+   "latOffsetDeg": -41.1803,
+   "lonOffsetDeg": 179.0786,
+   "altKm": 273.5,
+   "speedKmh": 27336,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 3494.0,
+   "latOffsetDeg": -37.3956,
+   "lonOffsetDeg": 180.2065,
+   "altKm": 272.54,
+   "speedKmh": 27340,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 3554.0,
+   "latOffsetDeg": -33.6082,
+   "lonOffsetDeg": 181.326,
+   "altKm": 271.77,
+   "speedKmh": 27343,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 3614.0,
+   "latOffsetDeg": -29.8206,
+   "lonOffsetDeg": 182.449,
+   "altKm": 271.17,
+   "speedKmh": 27346,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 3674.0,
+   "latOffsetDeg": -26.0355,
+   "lonOffsetDeg": 183.5875,
+   "altKm": 270.76,
+   "speedKmh": 27347,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 3734.0,
+   "latOffsetDeg": -22.2558,
+   "lonOffsetDeg": 184.754,
+   "altKm": 270.52,
+   "speedKmh": 27348,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 3794.0,
+   "latOffsetDeg": -18.4843,
+   "lonOffsetDeg": 185.9619,
+   "altKm": 270.46,
+   "speedKmh": 27348,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 3854.0,
+   "latOffsetDeg": -14.7242,
+   "lonOffsetDeg": 187.2262,
+   "altKm": 270.57,
+   "speedKmh": 27348,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 3914.0,
+   "latOffsetDeg": -10.9791,
+   "lonOffsetDeg": 188.5637,
+   "altKm": 270.84,
+   "speedKmh": 27346,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 3974.0,
+   "latOffsetDeg": -7.2529,
+   "lonOffsetDeg": 189.994,
+   "altKm": 271.25,
+   "speedKmh": 27344,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 4034.0,
+   "latOffsetDeg": -3.5503,
+   "lonOffsetDeg": 191.5403,
+   "altKm": 271.79,
+   "speedKmh": 27341,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 4094.0,
+   "latOffsetDeg": 0.1229,
+   "lonOffsetDeg": 193.2309,
+   "altKm": 272.43,
+   "speedKmh": 27338,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 4154.0,
+   "latOffsetDeg": 3.7599,
+   "lonOffsetDeg": 195.1002,
+   "altKm": 273.17,
+   "speedKmh": 27335,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 4214.0,
+   "latOffsetDeg": 7.352,
+   "lonOffsetDeg": 197.1914,
+   "altKm": 273.98,
+   "speedKmh": 27331,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 4274.0,
+   "latOffsetDeg": 10.8882,
+   "lonOffsetDeg": 199.5589,
+   "altKm": 274.85,
+   "speedKmh": 27327,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 4334.0,
+   "latOffsetDeg": 14.3539,
+   "lonOffsetDeg": 202.2722,
+   "altKm": 275.74,
+   "speedKmh": 27322,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 4394.0,
+   "latOffsetDeg": 17.7299,
+   "lonOffsetDeg": 205.4206,
+   "altKm": 276.64,
+   "speedKmh": 27318,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 4454.0,
+   "latOffsetDeg": 20.9899,
+   "lonOffsetDeg": 209.1186,
+   "altKm": 277.54,
+   "speedKmh": 27314,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 4514.0,
+   "latOffsetDeg": 24.0983,
+   "lonOffsetDeg": 213.5122,
+   "altKm": 278.41,
+   "speedKmh": 27310,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 4574.0,
+   "latOffsetDeg": 27.0057,
+   "lonOffsetDeg": 218.7813,
+   "altKm": 279.23,
+   "speedKmh": 27306,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 4634.0,
+   "latOffsetDeg": 29.6446,
+   "lonOffsetDeg": 225.1329,
+   "altKm": 279.99,
+   "speedKmh": 27303,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 4694.0,
+   "latOffsetDeg": 31.9248,
+   "lonOffsetDeg": 232.7699,
+   "altKm": 280.68,
+   "speedKmh": 27299,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 4754.0,
+   "latOffsetDeg": 33.7334,
+   "lonOffsetDeg": 241.8127,
+   "altKm": 281.28,
+   "speedKmh": 27297,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 4814.0,
+   "latOffsetDeg": 34.9454,
+   "lonOffsetDeg": 252.1688,
+   "altKm": 281.79,
+   "speedKmh": 27294,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 4874.0,
+   "latOffsetDeg": 35.4522,
+   "lonOffsetDeg": 263.4072,
+   "altKm": 282.2,
+   "speedKmh": 27293,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 4934.0,
+   "latOffsetDeg": 35.2008,
+   "lonOffsetDeg": 274.7854,
+   "altKm": 282.51,
+   "speedKmh": 27291,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 4994.0,
+   "latOffsetDeg": 34.2184,
+   "lonOffsetDeg": 285.5052,
+   "altKm": 282.71,
+   "speedKmh": 27291,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 5054.0,
+   "latOffsetDeg": 32.5995,
+   "lonOffsetDeg": 295.0155,
+   "altKm": 282.81,
+   "speedKmh": 27290,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 5114.0,
+   "latOffsetDeg": 30.4677,
+   "lonOffsetDeg": 303.1198,
+   "altKm": 282.81,
+   "speedKmh": 27290,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 5174.0,
+   "latOffsetDeg": 27.9421,
+   "lonOffsetDeg": 309.8833,
+   "altKm": 282.72,
+   "speedKmh": 27291,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 5234.0,
+   "latOffsetDeg": 25.121,
+   "lonOffsetDeg": 315.4927,
+   "altKm": 282.56,
+   "speedKmh": 27292,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 5294.0,
+   "latOffsetDeg": 22.0791,
+   "lonOffsetDeg": 320.1589,
+   "altKm": 282.32,
+   "speedKmh": 27293,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 5354.0,
+   "latOffsetDeg": 18.8713,
+   "lonOffsetDeg": 324.0727,
+   "altKm": 282.02,
+   "speedKmh": 27295,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 5414.0,
+   "latOffsetDeg": 15.5375,
+   "lonOffsetDeg": 327.3913,
+   "altKm": 281.69,
+   "speedKmh": 27297,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 5474.0,
+   "latOffsetDeg": 12.1066,
+   "lonOffsetDeg": 330.2392,
+   "altKm": 281.33,
+   "speedKmh": 27299,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 5534.0,
+   "latOffsetDeg": 8.6,
+   "lonOffsetDeg": 332.7137,
+   "altKm": 280.97,
+   "speedKmh": 27301,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 5594.0,
+   "latOffsetDeg": 5.0336,
+   "lonOffsetDeg": 334.8902,
+   "altKm": 280.62,
+   "speedKmh": 27303,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 5654.0,
+   "latOffsetDeg": 1.4194,
+   "lonOffsetDeg": 336.8277,
+   "altKm": 280.3,
+   "speedKmh": 27305,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 5700.0,
+   "latOffsetDeg": -1.3778,
+   "lonOffsetDeg": 338.1809,
+   "altKm": 280.08,
+   "speedKmh": 27306,
+   "segment": "coast_arc",
+   "confidence": "estimated"
+  },
+  {
+   "t": 152.0,
+   "latOffsetDeg": -0.6219,
+   "lonOffsetDeg": 0.3134,
+   "altKm": 66.0,
+   "speedKmh": 7780,
+   "segment": "booster_boostback",
+   "confidence": "estimated"
+  },
+  {
+   "t": 160.0,
+   "latOffsetDeg": -0.747,
+   "lonOffsetDeg": 0.376,
+   "altKm": 73.94,
+   "speedKmh": 7651,
+   "segment": "booster_boostback",
+   "confidence": "estimated"
+  },
+  {
+   "t": 170.0,
+   "latOffsetDeg": -0.903,
+   "lonOffsetDeg": 0.4536,
+   "altKm": 83.05,
+   "speedKmh": 7501,
+   "segment": "booster_boostback",
+   "confidence": "estimated"
+  },
+  {
+   "t": 180.0,
+   "latOffsetDeg": -1.0586,
+   "lonOffsetDeg": 0.5305,
+   "altKm": 91.27,
+   "speedKmh": 7364,
+   "segment": "booster_boostback",
+   "confidence": "estimated"
+  },
+  {
+   "t": 190.0,
+   "latOffsetDeg": -1.214,
+   "lonOffsetDeg": 0.6066,
+   "altKm": 98.6,
+   "speedKmh": 7241,
+   "segment": "booster_boostback",
+   "confidence": "estimated"
+  },
+  {
+   "t": 200.0,
+   "latOffsetDeg": -1.3692,
+   "lonOffsetDeg": 0.682,
+   "altKm": 105.05,
+   "speedKmh": 7130,
+   "segment": "booster_boostback",
+   "confidence": "estimated"
+  },
+  {
+   "t": 210.0,
+   "latOffsetDeg": -1.5242,
+   "lonOffsetDeg": 0.7569,
+   "altKm": 110.61,
+   "speedKmh": 7034,
+   "segment": "booster_boostback",
+   "confidence": "estimated"
+  },
+  {
+   "t": 220.0,
+   "latOffsetDeg": -1.679,
+   "lonOffsetDeg": 0.8311,
+   "altKm": 115.29,
+   "speedKmh": 6952,
+   "segment": "booster_boostback",
+   "confidence": "estimated"
+  },
+  {
+   "t": 230.0,
+   "latOffsetDeg": -1.8337,
+   "lonOffsetDeg": 0.9048,
+   "altKm": 119.09,
+   "speedKmh": 6885,
+   "segment": "booster_boostback",
+   "confidence": "estimated"
+  },
+  {
+   "t": 240.0,
+   "latOffsetDeg": -1.9883,
+   "lonOffsetDeg": 0.9779,
+   "altKm": 122.01,
+   "speedKmh": 6833,
+   "segment": "booster_boostback",
+   "confidence": "estimated"
+  },
+  {
+   "t": 250.0,
+   "latOffsetDeg": -2.143,
+   "lonOffsetDeg": 1.0506,
+   "altKm": 124.04,
+   "speedKmh": 6796,
+   "segment": "booster_boostback",
+   "confidence": "estimated"
+  },
+  {
+   "t": 260.0,
+   "latOffsetDeg": -2.2976,
+   "lonOffsetDeg": 1.1228,
+   "altKm": 125.2,
+   "speedKmh": 6775,
+   "segment": "booster_boostback",
+   "confidence": "estimated"
+  },
+  {
+   "t": 270.0,
+   "latOffsetDeg": -2.4523,
+   "lonOffsetDeg": 1.1946,
+   "altKm": 125.48,
+   "speedKmh": 6770,
+   "segment": "booster_boostback",
+   "confidence": "estimated"
+  },
+  {
+   "t": 280.0,
+   "latOffsetDeg": -2.6072,
+   "lonOffsetDeg": 1.2661,
+   "altKm": 124.89,
+   "speedKmh": 6781,
+   "segment": "booster_boostback",
+   "confidence": "estimated"
+  },
+  {
+   "t": 290.0,
+   "latOffsetDeg": -2.7621,
+   "lonOffsetDeg": 1.3372,
+   "altKm": 123.41,
+   "speedKmh": 6808,
+   "segment": "booster_boostback",
+   "confidence": "estimated"
+  },
+  {
+   "t": 300.0,
+   "latOffsetDeg": -2.9172,
+   "lonOffsetDeg": 1.408,
+   "altKm": 121.05,
+   "speedKmh": 6850,
+   "segment": "booster_boostback",
+   "confidence": "estimated"
+  },
+  {
+   "t": 310.0,
+   "latOffsetDeg": -3.0726,
+   "lonOffsetDeg": 1.4785,
+   "altKm": 117.81,
+   "speedKmh": 6908,
+   "segment": "booster_boostback",
+   "confidence": "estimated"
+  },
+  {
+   "t": 320.0,
+   "latOffsetDeg": -3.2282,
+   "lonOffsetDeg": 1.5487,
+   "altKm": 113.7,
+   "speedKmh": 6980,
+   "segment": "booster_boostback",
+   "confidence": "estimated"
+  },
+  {
+   "t": 330.0,
+   "latOffsetDeg": -3.3841,
+   "lonOffsetDeg": 1.6188,
+   "altKm": 108.7,
+   "speedKmh": 7068,
+   "segment": "booster_boostback",
+   "confidence": "estimated"
+  },
+  {
+   "t": 340.0,
+   "latOffsetDeg": -3.5404,
+   "lonOffsetDeg": 1.6886,
+   "altKm": 102.81,
+   "speedKmh": 7169,
+   "segment": "booster_boostback",
+   "confidence": "estimated"
+  },
+  {
+   "t": 350.0,
+   "latOffsetDeg": -3.6971,
+   "lonOffsetDeg": 1.7584,
+   "altKm": 96.04,
+   "speedKmh": 7284,
+   "segment": "booster_boostback",
+   "confidence": "estimated"
+  },
+  {
+   "t": 360.0,
+   "latOffsetDeg": -3.8542,
+   "lonOffsetDeg": 1.828,
+   "altKm": 88.39,
+   "speedKmh": 7413,
+   "segment": "booster_boostback",
+   "confidence": "estimated"
+  },
+  {
+   "t": 370.0,
+   "latOffsetDeg": -4.0068,
+   "lonOffsetDeg": 1.8953,
+   "altKm": 80.12,
+   "speedKmh": 6740,
+   "segment": "booster_entry",
+   "confidence": "estimated"
+  },
+  {
+   "t": 380.0,
+   "latOffsetDeg": -4.1321,
+   "lonOffsetDeg": 1.9504,
+   "altKm": 72.55,
+   "speedKmh": 5347,
+   "segment": "booster_entry",
+   "confidence": "estimated"
+  },
+  {
+   "t": 390.0,
+   "latOffsetDeg": -4.2266,
+   "lonOffsetDeg": 1.9918,
+   "altKm": 66.05,
+   "speedKmh": 4475,
+   "segment": "booster_entry",
+   "confidence": "estimated"
+  },
+  {
+   "t": 400.0,
+   "latOffsetDeg": -4.3149,
+   "lonOffsetDeg": 2.0304,
+   "altKm": 59.04,
+   "speedKmh": 4663,
+   "segment": "booster_entry",
+   "confidence": "estimated"
+  },
+  {
+   "t": 410.0,
+   "latOffsetDeg": -4.4034,
+   "lonOffsetDeg": 2.069,
+   "altKm": 51.11,
+   "speedKmh": 4862,
+   "segment": "booster_entry",
+   "confidence": "estimated"
+  },
+  {
+   "t": 420.0,
+   "latOffsetDeg": -4.4918,
+   "lonOffsetDeg": 2.1076,
+   "altKm": 42.26,
+   "speedKmh": 5057,
+   "segment": "booster_entry",
+   "confidence": "estimated"
+  },
+  {
+   "t": 430.0,
+   "latOffsetDeg": -4.5795,
+   "lonOffsetDeg": 2.1458,
+   "altKm": 32.57,
+   "speedKmh": 5180,
+   "segment": "booster_entry",
+   "confidence": "estimated"
+  },
+  {
+   "t": 440.0,
+   "latOffsetDeg": -4.6631,
+   "lonOffsetDeg": 2.1822,
+   "altKm": 22.47,
+   "speedKmh": 4903,
+   "segment": "booster_entry",
+   "confidence": "estimated"
+  },
+  {
+   "t": 450.0,
+   "latOffsetDeg": -4.7303,
+   "lonOffsetDeg": 2.2115,
+   "altKm": 13.55,
+   "speedKmh": 3530,
+   "segment": "booster_entry",
+   "confidence": "estimated"
+  },
+  {
+   "t": 460.0,
+   "latOffsetDeg": -4.769,
+   "lonOffsetDeg": 2.2283,
+   "altKm": 7.74,
+   "speedKmh": 1938,
+   "segment": "booster_entry",
+   "confidence": "estimated"
+  },
+  {
+   "t": 470.0,
+   "latOffsetDeg": -4.7878,
+   "lonOffsetDeg": 2.2365,
+   "altKm": 4.2,
+   "speedKmh": 1184,
+   "segment": "booster_entry",
+   "confidence": "estimated"
+  },
+  {
+   "t": 480.0,
+   "latOffsetDeg": -4.7975,
+   "lonOffsetDeg": 2.2408,
+   "altKm": 1.67,
+   "speedKmh": 864,
+   "segment": "booster_entry",
+   "confidence": "estimated"
+  },
+  {
+   "t": 481.0,
+   "latOffsetDeg": -4.7982,
+   "lonOffsetDeg": 2.2411,
+   "altKm": 1.45,
+   "speedKmh": 844,
+   "segment": "booster_landing",
+   "confidence": "estimated"
+  },
+  {
+   "t": 484.0,
+   "latOffsetDeg": -4.7998,
+   "lonOffsetDeg": 2.2418,
+   "altKm": 0.88,
+   "speedKmh": 605,
+   "segment": "booster_landing",
+   "confidence": "estimated"
+  },
+  {
+   "t": 487.0,
+   "latOffsetDeg": -4.8007,
+   "lonOffsetDeg": 2.2422,
+   "altKm": 0.47,
+   "speedKmh": 415,
+   "segment": "booster_landing",
+   "confidence": "estimated"
+  },
+  {
+   "t": 490.0,
+   "latOffsetDeg": -4.8012,
+   "lonOffsetDeg": 2.2424,
+   "altKm": 0.2,
+   "speedKmh": 257,
+   "segment": "booster_landing",
+   "confidence": "estimated"
+  },
+  {
+   "t": 493.0,
+   "latOffsetDeg": -4.8014,
+   "lonOffsetDeg": 2.2425,
+   "altKm": 0.05,
+   "speedKmh": 113,
+   "segment": "booster_landing",
+   "confidence": "estimated"
+  },
+  {
+   "t": 496.0,
+   "latOffsetDeg": -4.8014,
+   "lonOffsetDeg": 2.2425,
+   "altKm": 0.01,
+   "speedKmh": 3,
+   "segment": "booster_landing",
+   "confidence": "estimated"
+  },
+  {
+   "t": 499.0,
+   "latOffsetDeg": -4.8014,
+   "lonOffsetDeg": 2.2425,
+   "altKm": 0.0,
+   "speedKmh": 4,
+   "segment": "booster_landing",
+   "confidence": "estimated"
+  },
+  {
+   "t": 502.0,
+   "latOffsetDeg": -4.8014,
+   "lonOffsetDeg": 2.2425,
+   "altKm": 0.0,
+   "speedKmh": 6,
+   "segment": "booster_landing",
+   "confidence": "estimated"
+  },
+  {
+   "t": 503.0,
+   "latOffsetDeg": -4.8014,
+   "lonOffsetDeg": 2.2425,
+   "altKm": 0.0,
+   "speedKmh": 6,
+   "segment": "booster_landing",
+   "confidence": "estimated"
+  }
+ ]
+}

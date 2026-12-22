@@ -8,9 +8,9 @@
  "source": "SatFleet simulator (not telemetry)",
  "sheet": "Electron",
  "notes": [],
- "inputHash": "53fdcc2a640e675d",
+ "inputHash": "20908fed251e5e2f",
  "launchSite": {
-  "name": "",
+  "name": "Unknown Pad",
   "locationName": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
   "lat": -39.260881,
   "lon": 177.865826

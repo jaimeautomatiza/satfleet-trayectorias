@@ -8,9 +8,9 @@
  "source": "SatFleet simulator (not telemetry)",
  "sheet": "Falcon 9 Block 5",
  "notes": [],
- "inputHash": "252ee51568d0adcc",
+ "inputHash": "87136dd6ed6ed0bd",
  "launchSite": {
-  "name": "",
+  "name": "Space Launch Complex 4E",
   "locationName": "Vandenberg SFB, CA, USA",
   "lat": 34.632,
   "lon": -120.611
@@ -369,7 +369,7 @@
    "latOffsetDeg": -3.7571,
    "lonOffsetDeg": 1.7882,
    "altKm": 153.64,
-   "speedKmh": 11474,
+   "speedKmh": 11473,
    "segment": "stage2_insertion",
    "confidence": "estimated"
   },
