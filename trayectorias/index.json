@@ -8,7 +8,7 @@
    "file": "599ba2df-7483-4b2f-a083-2b5ddc06e069.json",
    "hash": "857f9567ec2296fb",
    "image": "599ba2df-7483-4b2f-a083-2b5ddc06e069.jpg",
-   "imageHash": "621fa56ab8920c36"
+   "imageHash": "ba9383312aabd0d3"
   },
   "3cdb9dee-b5cb-406c-bbd1-06a219930fb7": {
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -18,7 +18,7 @@
    "file": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7.json",
    "hash": "94357956d31e9ecc",
    "image": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7.jpg",
-   "imageHash": "6687cbbe09bac428"
+   "imageHash": "0d9359e342eee8ab"
   },
   "fa12ae06-9a43-447b-836b-977e5a3fdc97": {
    "name": "Smart Dragon 3 | Geely Constellation Group 07?",
@@ -28,7 +28,7 @@
    "file": "fa12ae06-9a43-447b-836b-977e5a3fdc97.json",
    "hash": "46b7b1f7c4e60d83",
    "image": "fa12ae06-9a43-447b-836b-977e5a3fdc97.jpg",
-   "imageHash": "1878a461427734ba"
+   "imageHash": "44cb6ba03150abc7"
   },
   "2827cda3-4066-4607-a3f5-2baac564cafd": {
    "name": "Long March 12 | SatNet LEO Group TBD?",
@@ -38,7 +38,7 @@
    "file": "2827cda3-4066-4607-a3f5-2baac564cafd.json",
    "hash": "1271987f8fbc610c",
    "image": "2827cda3-4066-4607-a3f5-2baac564cafd.jpg",
-   "imageHash": "4943033ad6300384"
+   "imageHash": "859362697360096c"
   },
   "935c53f8-218c-425f-9644-6d083e9aa2fc": {
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
@@ -48,17 +48,10 @@
    "file": "935c53f8-218c-425f-9644-6d083e9aa2fc.json",
    "hash": "9afe5eff645089c9",
    "image": "935c53f8-218c-425f-9644-6d083e9aa2fc.jpg",
-   "imageHash": "aad47090041230e6"
+   "imageHash": "c41640bf68e6eb3e"
   }
  },
  "missing": {
-  "82949491-5117-4e7c-8d48-10304d2868ca": {
-   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-   "net": "2026-12-22T21:00:00Z",
-   "rocket": "Soyuz 2.1b Fregat",
-   "reason": "no se sabe la inclinacion de la orbita",
-   "sheet": true
-  },
   "113d7d42-1e9d-4431-87a7-ccdf61580f4e": {
    "name": "Long March 2C | Unknown Payload",
    "net": "2026-12-24T14:25:00Z",
