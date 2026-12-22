@@ -1,0 +1,31 @@
+name: Trayectorias
+on:
+  schedule:
+    - cron: "17 */4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency: trayectorias
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy scipy
+      - run: python simulador/generar.py
+      - name: Guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A trayectorias avisados.json
+          git diff --cached --quiet || (git commit -m "Trayectorias al dia" && git push)
+      - name: Avisar
+        if: hashFiles('aviso.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "Vuelos que necesitan datos" --body-file aviso.md --assignee "${{ github.repository_owner }}"

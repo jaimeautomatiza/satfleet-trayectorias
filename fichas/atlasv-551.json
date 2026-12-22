@@ -1,0 +1,53 @@
+{
+  "nombre": "Atlas V 551",
+  "coincide": [
+    "Atlas V 551"
+  ],
+  "comprobada": "Comparada con el perfil anterior de SatFleet",
+  "carga_kg": 16900,
+  "insercion_km": 482,
+  "apogeo_km": 485,
+  "tiempos_tipicos": {
+    "maxq": 48,
+    "srb": 101,
+    "fairing": 206,
+    "meco": 264,
+    "sep": 270,
+    "ses1": 280,
+    "seco1": 1005
+  },
+  "motor": {
+    "m1dry": 21350.0,
+    "m1prop": 284100.0,
+    "m2dry": 2320.0,
+    "m2prop": 20830.0,
+    "fairing": 4400.0,
+    "F1sl": 3827000.0,
+    "F1vac": 4152000.0,
+    "isp1vac": 337.8,
+    "isp1sl": 311,
+    "F2": 106300.0,
+    "isp2": 453.8,
+    "Aref": 24,
+    "CdA_b": 15,
+    "F1eng": 1,
+    "entry_thr": 1,
+    "gmax": 4.6,
+    "bucket": 0.75,
+    "bucket_w": 25,
+    "t_vert": 6,
+    "t_kick": 8,
+    "srb": {
+      "m0": 46700.0,
+      "mdry": 4100.0,
+      "Fvac": 1690000.0,
+      "isp": 279.3,
+      "burn": 94,
+      "n": 5,
+      "Ae": 1.6,
+      "k0": 0.98,
+      "k1": 0.489,
+      "A": 8
+    }
+  }
+}

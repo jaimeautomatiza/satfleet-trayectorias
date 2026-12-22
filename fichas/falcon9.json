@@ -1,0 +1,40 @@
+{
+  "nombre": "Falcon 9 Block 5",
+  "coincide": [
+    "Falcon 9"
+  ],
+  "comprobada": "Comparada con el directo de Starlink 15-18 y NROL-136",
+  "carga_kg": 16000,
+  "insercion_km": 138,
+  "correccion_s": {
+    "meco": 4,
+    "sep": 4,
+    "ses1": 4,
+    "seco1": 5
+  },
+  "tiempos_tipicos": null,
+  "motor": {
+    "m1dry": 25600.0,
+    "m1prop": 411000.0,
+    "m2dry": 4000.0,
+    "m2prop": 107500.0,
+    "fairing": 1900.0,
+    "F1sl": 7607000.0,
+    "F1vac": 8227000.0,
+    "isp1sl": 282,
+    "isp1vac": 311,
+    "F1eng": 845000.0,
+    "F2": 981000.0,
+    "isp2": 348,
+    "Aref": 21.2,
+    "CdA_b": 18.82,
+    "entry_thr": 0.766,
+    "gmax": 3.909,
+    "bucket": 0.72,
+    "bucket_w": 20,
+    "b_off": 7,
+    "p0": 0.899,
+    "t_vert": 9,
+    "t_kick": 8
+  }
+}

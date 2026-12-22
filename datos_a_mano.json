@@ -1,0 +1,19 @@
+[
+  {
+    "contiene": "LOXSAT",
+    "_nota": "Horario oficial de Rocket Lab. Inclinacion y salida al noreste: supuestas",
+    "inc": 40.0,
+    "sur": false,
+    "carga_kg": 320,
+    "insercion_km": 200,
+    "apogeo_km": 450,
+    "tiempos": {
+      "maxq": 67,
+      "meco": 157,
+      "sep": 160,
+      "ses1": 163,
+      "fairing": 221,
+      "seco1": 547
+    }
+  }
+]

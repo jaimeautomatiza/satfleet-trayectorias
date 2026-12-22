@@ -1,0 +1,41 @@
+{
+  "nombre": "Electron",
+  "coincide": [
+    "Electron"
+  ],
+  "comprobada": "Pendiente de comparar con un vuelo real",
+  "carga_kg": 250,
+  "insercion_km": 200,
+  "tiempos_tipicos": {
+    "maxq": 67,
+    "meco": 150,
+    "sep": 153,
+    "ses1": 156,
+    "fairing": 190,
+    "seco1": 547
+  },
+  "motor": {
+    "m1dry": 950,
+    "m1prop": 9250,
+    "m2dry": 250,
+    "m2prop": 2050,
+    "fairing": 44,
+    "F1sl": 210000.0,
+    "F1vac": 233000.0,
+    "isp1vac": 311,
+    "isp1sl": 280,
+    "F2": 25800.0,
+    "isp2": 343,
+    "Aref": 1.25,
+    "CdA_b": 2,
+    "F1eng": 1,
+    "entry_thr": 1,
+    "gmax": 7,
+    "bucket": 0.85,
+    "bucket_w": 12,
+    "b_off": 0,
+    "t_vert": 8,
+    "t_kick": 8,
+    "h_meco": 76
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "nombre": "Soyuz-2.1a / 2.1b",
+  "coincide": [
+    "Soyuz 2.1a",
+    "Soyuz 2.1b",
+    "Soyuz-2.1a",
+    "Soyuz-2.1b"
+  ],
+  "comprobada": "Comparada con las cifras publicadas de vuelos Soyuz MS",
+  "carga_kg": 7200,
+  "insercion_km": 200,
+  "apogeo_km": 242,
+  "tiempos_tipicos": {
+    "maxq": 72,
+    "srb": 119,
+    "fairing": 154,
+    "meco": 287,
+    "sep": 287.5,
+    "ses1": 288,
+    "seco1": 526
+  },
+  "motor": {
+    "m1dry": 6550.0,
+    "m1prop": 90100.0,
+    "m2dry": 2360.0,
+    "m2prop": 22900.0,
+    "fairing": 4500.0,
+    "F1sl": 792500.0,
+    "F1vac": 990200.0,
+    "isp1vac": 320.6,
+    "isp1sl": 258,
+    "F2": 297900.0,
+    "isp2": 326,
+    "Aref": 8,
+    "CdA_b": 5,
+    "F1eng": 1,
+    "entry_thr": 1,
+    "gmax": 6,
+    "bucket": 1,
+    "bucket_w": 0,
+    "t_vert": 8,
+    "t_kick": 8,
+    "dm_w": 0.5,
+    "srb": {
+      "m0": 43875.0,
+      "mdry": 5496.0,
+      "Fvac": 1021300.0,
+      "isp": 320.2,
+      "burn": 118,
+      "n": 4,
+      "Ae": 1.8,
+      "k0": 1,
+      "k1": 1,
+      "A": 15
+    }
+  }
+}
