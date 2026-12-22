@@ -7,7 +7,8 @@ Calcula por dónde va a pasar cada cohete y lo guarda en un archivo por vuelo. S
 1. Mira en The Space Devs los lanzamientos de los próximos 14 días.
 2. Para cada uno usa la ficha del cohete. Si no hay ficha, hace una aproximada.
 3. Simula el vuelo y guarda el resultado en `trayectorias/`.
-4. Si a un vuelo le falta algo, abre un aviso (Issue) y GitHub te manda un correo.
+4. Dibuja la imagen que sale al compartir ese lanzamiento.
+5. Si a un vuelo le falta algo, abre un aviso (Issue) y GitHub te manda un correo.
 
 Si no sabe a qué órbita va, no dibuja nada.
 
@@ -28,4 +29,4 @@ Si no sabe a qué órbita va, no dibuja nada.
 ## Uso a mano
 
 En GitHub: pestaña **Actions** > **Trayectorias** > **Run workflow**.
-En un ordenador: `pip install numpy scipy` y `python simulador/generar.py`.
+En un ordenador: `pip install numpy scipy pillow` y `python simulador/generar.py`.

@@ -17,8 +17,10 @@ from automatica import ficha_automatica, tiempos_automaticos   # noqa: E402
 from orbita import orbita                                      # noqa: E402
 from spacedevs import pedir, tiempos, aterrizaje               # noqa: E402
 from volar import volar                                        # noqa: E402
+try: from imagen import dibujar                                # noqa: E402
+except ImportError: dibujar = None                             # sin Pillow no hay imagen, pero todo lo demas funciona
 
-SAL = os.path.join(RAIZ, 'trayectorias'); VERSION = 2; DIAS = 14
+SAL = os.path.join(RAIZ, 'trayectorias'); VERSION = 2; DIBUJO = 1; DIAS = 14
 SIN_AUTOMATICA = ('starship', 'haste', 'new shepard')          # no son un vuelo normal de dos etapas a orbita
 leer = lambda p, d=None: json.load(open(p, encoding='utf-8')) if os.path.exists(p) else d
 
@@ -116,8 +118,12 @@ def main():
                 if hasattr(signal, 'SIGALRM'): signal.alarm(0)
                 if por: raise ValueError(por)
                 guardar(arch, empaquetar(l, p, r, firma)); print('NUEVA', l['name'], p['grado'], flush=True)
-            else: print('IGUAL', l['name'], flush=True)
+            else:
+                print('IGUAL', l['name'], flush=True); d = leer(arch)
+                if d['name'] != l['name']: d['name'] = l['name']; guardar(arch, d)   # le han puesto nombre definitivo
             nuevo[i] = dict(base, rocket=coh, grade=p['grado'], file=i + '.json', hash=firma)
+            foto = imagen(i, firma)
+            if foto: nuevo[i]['image'], nuevo[i]['imageHash'] = i + '.jpg', foto
             if p['grado'] == 'rough': falta[i] = dict(base, rocket=coh, reason='solo tiene ficha automatica', sheet=False)
         except Exception as e:                                  # un vuelo raro no puede parar a los demas
             if hasattr(signal, 'SIGALRM'): signal.alarm(0)
@@ -125,9 +131,22 @@ def main():
             if os.path.exists(os.path.join(SAL, i + '.json')): os.remove(os.path.join(SAL, i + '.json'))
     for i, d in ind.items():                                    # los ya lanzados se guardan 3 dias
         if i not in nuevo and i not in falta and 0 <= (ahora - dt.datetime.fromisoformat(d['net'].replace('Z', '+00:00'))).total_seconds() < 3 * 86400: nuevo[i] = d
-    for f in glob.glob(os.path.join(SAL, '*.json')):
-        if os.path.basename(f) != 'index.json' and os.path.basename(f)[:-5] not in nuevo: os.remove(f)
+    for f in glob.glob(os.path.join(SAL, '*.*')):
+        n = os.path.splitext(os.path.basename(f))[0]
+        if n != 'index' and n not in nuevo: os.remove(f)
     guardar(os.path.join(SAL, 'index.json'), dict(launches=nuevo, missing=falta)); avisar(falta)
+
+
+def imagen(i, firma):
+    """Imagen para compartir. Solo se dibuja si el vuelo o el dibujo han cambiado. Un fallo aqui no estropea nada mas."""
+    if dibujar is None: return None
+    d = leer(os.path.join(SAL, i + '.json')); arch = os.path.join(SAL, i + '.jpg')
+    marca = hashlib.sha256(json.dumps([DIBUJO, firma, d['name'], d['launchSite']]).encode()).hexdigest()[:16]
+    vieja = (leer(os.path.join(SAL, 'index.json'), {'launches': {}})['launches'].get(i) or {}).get('imageHash')
+    try:
+        if vieja != marca or not os.path.exists(arch): dibujar(d, arch); print('  imagen', d['name'], flush=True)
+        return marca
+    except Exception as e: print('  sin imagen', d['name'], '->', e, flush=True); return None
 
 
 def _tarde(*_): raise TimeoutError('tarda demasiado')
