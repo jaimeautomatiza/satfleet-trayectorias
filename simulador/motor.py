@@ -84,6 +84,11 @@ def cd_asc(M):
     return float(np.interp(M, [0, .8, 1.1, 1.5, 2.5, 5], [.30, .32, .50, .42, .30, .22]))
 
 
+def cd_baja(M, alto=1.):
+    """El propulsor cayendo de cola: el aire frena mas cerca de la velocidad del sonido."""
+    return float(np.interp(M, [0, .7, 1., 1.5, 2.5, 4.2, 6], [.75, .85, 1.2, 1.25, 1.1, alto, alto]))
+
+
 def step(f, t, y, dt):
     def add(a, b, s): return tuple(p + s*q for p, q in zip(a, b))
     k1 = f(t, y); k2 = f(t+dt/2, add(y, k1, dt/2)); k3 = f(t+dt/2, add(y, k2, dt/2)); k4 = f(t+dt, add(y, k3, dt))
@@ -126,10 +131,10 @@ class Launch:
             else:
                 e = unit((-r[1], r[0], 0)); n = cross(u, e); vu = dot(vr, u); ve = dot(vr, e); vn = dot(vr, n)
                 fw = ve*math.sin(az)+vn*math.cos(az); lt = ve*math.cos(az)-vn*math.sin(az)
-                g_ = math.atan2(vu, fw); c_ = max(-.05, min(.05, -.004*lt))
+                g_ = math.atan2(vu, fw) + math.radians(V.get('alfa', 0))*min(1, max(0, (t-80)/20)); c_ = max(-.05, min(.05, -.004*lt))
                 hz = tuple((math.sin(az)+c_*math.cos(az))*a + (math.cos(az)-c_*math.sin(az))*b for a, b in zip(e, n))
                 d = unit(tuple(math.cos(g_)*a + math.sin(g_)*b for a, b in zip(hz, u)))
-            q = thr * (V['bucket'] if T['maxq']-V['bucket_w'] < t < T['maxq']-V.get('b_off',-5) else 1) * min(1, V.get('p0', 1)+(1-V.get('p0', 1))*t/25)
+            q = thr * (V['bucket'] if T['maxq']-V['bucket_w'] < t < T['maxq']-V.get('b_off',-5) else 1) * min(1, V.get('p0', 1)+(1-V.get('p0', 1))*t/25) * (1 - V.get('afloja', 0)*max(0, t-V.get('afloja_t', 0))/100)
             F = q*(V['F1vac'] - (V['F1vac']-V['F1sl'])*p/101325)
             md = q*V['F1vac']/(V['isp1vac']*G0)
             if F/m > V['gmax']*G0:
@@ -138,7 +143,7 @@ class Launch:
             if B and t < B['burn']:
                 k = B['n']*(B['k0']+(B['k1']-B['k0'])*t/B['burn'])   # empuje que decae
                 F += k*(B['Fvac']-B['Ae']*p); md += k*B['Fvac']/(B['isp']*G0)
-            D = .5*rho*sp*sp*cd_asc(sp/c)*(V['Aref']+(B['A'] if B and t < T['srb'] else 0))
+            D = .5*rho*sp*sp*cd_asc(sp/c)*V.get('cd', 1)*(V['Aref']+(B['A'] if B and t < T['srb'] else 0))
             g = grav(r); vh = unit(vr) if sp > 1 else (0, 0, 0)
             return (*v, *(g[i] + (F*d[i] - D*vh[i])/m for i in range(3)), -md)
         return f
@@ -154,15 +159,15 @@ class Launch:
                 return (*v, *(g[i] - a*hd[i] for i in range(3)), -a*m/(V['isp1vac']*G0))
             if T['entry0'] < t < T['entry1']: F = 3*V['F1eng']*V['entry_thr']
             elif t > T['land0']: F = land*V['F1eng']
-            D = .5*rho*sp*sp*V['CdA_b']
-            a = (F*1.0 + (D if F == 0 or t > T['land0'] else .3*D))/m   # con el motor de cara, el aire frena menos
+            D = .5*rho*sp*sp*V['CdA_b']*(cd_baja(sp/c, V['cd_baja']) if V.get('cd_baja') else 1)
+            a = (F*1.0 + (D if F == 0 or t > T['land0'] else V.get('fr', .3)*D))/m   # con el motor de cara, el aire frena menos
             g = grav(r)
             return (*v, *(g[i] - a*vh[i] for i in range(3)), -F/(V['isp1sl']*G0))
         return f
 
     def y0(s):
         L = s.L; r = geo2ecef(L['lat'], L['lon'], L.get('alt', 100))
-        V = s.V; B = V.get('srb'); m = V['m1dry']+V['m1prop']+V['m2dry']+V['m2prop']+V['fairing']+L['payload']+(B['n']*B['m0'] if B else 0)
+        V = s.V; B = V.get('srb'); m = (V.get('m0') or V['m1dry']+V['m1prop']+V['m2dry']+V['m2prop']+V['fairing'])+L['payload']+(B['n']*B['m0'] if B else 0)
         return (*r, -WE*r[1], WE*r[0], 0.0, m)
 
     def stage1(s, az, kick, thr, log=None):
@@ -186,6 +191,22 @@ class Launch:
         for a, b in seq+[ (s.T['entry0'], s.T['entry1']), (s.T['entry1'], s.T['land0']), (s.T['land0'], s.T['land1'])]:
             y = run(f, a, b, y, s.dt if a < s.T['land0'] else .25, log)
         return y
+
+    def aterriza(s, y, t, log):
+        """Desde el final de la quema de entrada: busca cuando encender para posarse a velocidad cero."""
+        V, T = s.V, s.T; P = [(t, y)]; f = s.f_boost(V['aterriza']); T['land0'] = 1e9
+        while alt(P[-1][1][:3]) > 0 and P[-1][0] < t+400: P.append((P[-1][0]+.5, step(f, P[-1][0], P[-1][1], .5)))
+        def fin(a, reg=None):
+            i = min(len(P)-1, max(0, int((a-t)/.5))); T['land0'] = 0; q, w = P[i]
+            while dot(vrel(w[:3], w[3:6]), up(w[:3])) < -1 and q < a+90:
+                w = step(f, q, w, .25); q += .25
+                if reg is not None: reg.append((q, w))
+            return q, w
+        lo, hi = t, P[-1][0]
+        for _ in range(18):
+            a = (lo+hi)/2; lo, hi = (a, hi) if alt(fin(a)[1][:3]) > 0 else (lo, a)
+        reg = []; q, w = fin(lo, reg); log += [k for k in P[1:] if k[0] <= lo]+reg; T['land0'], T['land1'] = lo, q
+        return w
 
     def ground(s, t, r):
         a = -WE*t; c, k = math.cos(a), math.sin(a)
@@ -247,7 +268,7 @@ class Launch:
             r, v, m = y[:3], y[3:6], y[6]; u = up(r)
             w = vrel(r, v); vz = dot(w, u); hz = unit(tuple(w[i]-vz*u[i] for i in range(3)))
             th = math.atan(a - b*(t-T['ses1'])/300)
-            F = V['F2'] if t >= T['ses1'] else 0
+            F = min(V['F2'], V.get('gmax2', 99)*G0*m) if t >= T['ses1'] else 0      # al final afloja para no pasarse de aceleracion
             g = grav(r); vr = vrel(r, v); sp = norm(vr); rho = atm(alt(r))[0]; D = .5*rho*sp*.6*V['Aref']
             return (*v, *(g[i] + F*(math.cos(th)*hz[i]+math.sin(th)*u[i])/m - D*vr[i]/m for i in range(3)), -F/(V['isp2']*G0))
         return f

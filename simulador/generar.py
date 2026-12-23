@@ -8,6 +8,7 @@ import glob
 import hashlib
 import json
 import os
+import re
 import signal
 import sys
 import numpy as np
@@ -16,6 +17,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__)); RAIZ = os.path.dirname(AQUI);
 from automatica import ficha_automatica, tiempos_automaticos   # noqa: E402
 from orbita import orbita                                      # noqa: E402
 from spacedevs import pedir, tiempos, aterrizaje               # noqa: E402
+from plantilla import buscar, volar_plantilla                 # noqa: E402
 from volar import volar                                        # noqa: E402
 try: from imagen import dibujar                                # noqa: E402
 except ImportError: dibujar = None                             # sin Pillow no hay imagen, pero todo lo demas funciona
@@ -41,8 +43,12 @@ def preparar(l, fichas, mano):
     else:
         O, por = orbita(nom, ((l.get('mission') or {}).get('orbit') or {}).get('abbrev'), lat, base)
         if O is None: return None, por, coh, F is not None
+    M = None if F else buscar(coh, O, lat, ((l.get('mission') or {}).get('orbit') or {}).get('abbrev'))
+    if M:                                                   # cohete sin ficha propia pero con un vuelo parecido del DLR
+        return dict(plantilla=M['vuelo'], v=dict(lat=lat, lon=lon, inc=O['inc'], sur=O['sur'], tiempos=T), fin=5700, grado='rough',
+                    avisos=[a for a in O['avisos'] if 'espera' not in a or M['apo'] < 1e4]+['forma del vuelo: IGEL 2024 (DLR, CC BY 4.0), adaptada'], ficha='plantilla', cohete=coh, pad=pad.get('name') or '', base=base), '', coh, True
     if F:
-        V = dict(F['motor']); carga = m.get('carga_kg', F['carga_kg']); tip = F.get('tiempos_tipicos')
+        V = dict(F['motor']); carga = m.get('carga_kg', F['carga_kg']); tip = F.get('tiempos_tipicos'); tip = tip.get(modo, tip.get('barcaza', tip)) if tip else tip
         if not all(k in T for k in ('meco', 'ses1', 'seco1')):
             if not tip: return None, 'todavia no hay cronologia', coh, True
             T = dict(tip); O['avisos'].append('cronologia tipica del cohete, no la oficial de este vuelo')
@@ -57,11 +63,14 @@ def preparar(l, fichas, mano):
     for a, b in (('insercion_km', 'ins_km'), ('apogeo_km', 'apo_km')):
         if a in m: O[b] = float(m[a])
     if 'dragon' in nom.lower() or 'crew-' in nom.lower() or 'crs' in nom.lower() or 'axiom' in nom.lower():
-        if F and 'Falcon 9' in F['coincide']: V['fairing'] = 0.; carga = 12500; T['fairing'] = T['ses1'] + 1; O['ins_km'], O['apo_km'] = 190., 210.
+        if F and 'Falcon 9' in F['coincide']:
+            V['fairing'] = 0.; carga = 12500; T['fairing'] = T['ses1'] + 1; O['ins_km'], O['apo_km'] = 198., 210.
+            if not re.search(r'crs|cargo', nom.lower()): V.update(V.get('tripulado', {}))      # con astronautas empuja mas suave
+    elif F and 'insercion_tope_km' in F: O['ins_km'] = min(O['ins_km'], F['insercion_tope_km'])
     T.setdefault('maxq', 70); T.setdefault('fairing', T['ses1'] + 30); T.setdefault('sep', T['meco'] + 3)
-    if modo != 'desechable' and not all(k in T for k in ('entry0', 'entry1', 'land0', 'land1')):
+    if modo != 'desechable' and 'giro' not in V and not all(k in T for k in ('entry0', 'entry1', 'land0', 'land1')):
         return None, 'falta la cronologia del aterrizaje', coh, F is not None
-    if modo == 'barcaza' and not km: return None, 'falta la distancia de la barcaza', coh, F is not None
+    if modo == 'barcaza' and 'giro' not in V and not km: return None, 'falta la distancia de la barcaza', coh, F is not None
     v = dict(lat=lat, lon=lon, payload=carga, inc=O['inc'], sur=O['sur'], ins_km=O['ins_km'], apo_km=O['apo_km'], tiempos=T, modo=modo, ship_km=km)
     fin = min(T['seco1'] + 900, T.get('ses2', 1e9)) if any('orbita de espera' in a for a in O['avisos']) else 5700
     return dict(V=V, v=v, fin=fin, grado='estimated' if F else 'rough', avisos=O['avisos'], ficha=F['nombre'] if F else 'automatica', cohete=coh, pad=pad.get('name') or '', base=base), '', coh, F is not None
@@ -85,7 +94,7 @@ def empaquetar(l, p, r, firma):
             f = lambda c: float(np.interp(t, S[:, 0], c))
             P.append(dict(t=round(float(t), 1), latOffsetDeg=round(f(S[:, 1]) - lat0, 4), lonOffsetDeg=round(f(lo) - lon0, 4), altKm=round(max(0., f(S[:, 3])), 2),
                           speedKmh=round(f(S[:, 4])), segment=seg(t) if callable(seg) else seg, confidence=p['grado']))
-    m, s = T['meco'], T['seco1']; B = np.vstack([r['sube'], r['orbita']])
+    p['fin'] = min(p['fin'], r['orbita'][-1, 0]); m, s = T['meco'], T['seco1']; B = np.vstack([r['sube'], r['orbita']])
     pon(B, list(np.arange(0, m, 8)) + [m], 'ascent_stage1')
     pon(B, sorted({m + 2, s, *np.arange(m + 12, s, 12)}), 'stage2_insertion')
     pon(B, list(np.arange(s + 30, p['fin'], 60)) + [p['fin']], 'coast_arc')
@@ -114,7 +123,7 @@ def main():
             firma = hashlib.sha256(json.dumps([VERSION, p], sort_keys=True).encode()).hexdigest()[:16]; arch = os.path.join(SAL, i + '.json')
             if (leer(arch) or {}).get('inputHash') != firma:
                 if hasattr(signal, 'SIGALRM'): signal.signal(signal.SIGALRM, _tarde); signal.alarm(600)
-                r = volar(p['V'], p['v'], p['fin']); por = revisar(r)
+                r = volar_plantilla(p['plantilla'], p['v'], p['fin']) if 'plantilla' in p else volar(p['V'], p['v'], p['fin']); por = revisar(r)
                 if hasattr(signal, 'SIGALRM'): signal.alarm(0)
                 if por: raise ValueError(por)
                 guardar(arch, empaquetar(l, p, r, firma)); print('NUEVA', l['name'], p['grado'], flush=True)
@@ -124,7 +133,7 @@ def main():
             nuevo[i] = dict(base, rocket=coh, grade=p['grado'], file=i + '.json', hash=firma)
             foto = imagen(i, firma)
             if foto: nuevo[i]['image'], nuevo[i]['imageHash'] = i + '.jpg', foto
-            if p['grado'] == 'rough': falta[i] = dict(base, rocket=coh, reason='solo tiene ficha automatica', sheet=False)
+            if p['grado'] == 'rough' and 'plantilla' not in p: falta[i] = dict(base, rocket=coh, reason='solo tiene ficha automatica', sheet=False)
         except Exception as e:                                  # un vuelo raro no puede parar a los demas
             if hasattr(signal, 'SIGALRM'): signal.alarm(0)
             falta[i] = dict(base, rocket='', reason=f'error: {e}', sheet=False); print('ERROR', l['name'], '->', e, flush=True)

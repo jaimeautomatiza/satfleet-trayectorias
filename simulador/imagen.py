@@ -278,7 +278,7 @@ def dibujar(perfil, salida):
             d.text((p[0], p[1] + yy), tx, font=l, fill=co, stroke_width=3 * S, stroke_fill=FONDO)
     ev = {e['id']: e['t'] for e in perfil['events']}
     tr = lambda t: f'after about {round(t / 60)} min'
-    punto(sube[0], BLANCO, 'Launch', (L.get('locationName') or '').split(',')[0][:30] or 'Launch pad')
+    punto(sube[0], BLANCO, 'Launch', (L.get('locationName') or '').split(',')[0][:42] or 'Launch pad')
     if len(vue):
         punto(vue[-1], AMARILLO, 'Booster landing', tr(ev.get('landing', vue[-1][0])))
     punto(sube[-1], LILA, 'In orbit', tr(ev.get('seco1', sube[-1][0])))
@@ -290,4 +290,7 @@ def dibujar(perfil, salida):
     lg = Image.open(os.path.join(REC, 'logo.png')).convert('RGBA').resize((52 * S, 52 * S), Image.LANCZOS)
     im.paste(lg, (56 * S, 528 * S), lg)
     d.text((120 * S, 538 * S), 'SatFleet Live', font=_letra(700, 26), fill=BLANCO)
+    if perfil.get('sheet') == 'plantilla':
+        te, f = 'Path adapted from IGEL 2024 (DLR), CC BY 4.0', _letra(500, 16)
+        d.text((W * S - 24 * S - f.getlength(te), 598 * S), te, font=f, fill=GRIS)
     im.resize((W, H), Image.LANCZOS).save(salida, quality=88, progressive=True)

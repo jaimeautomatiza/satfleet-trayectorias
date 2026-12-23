@@ -3,38 +3,122 @@
   "coincide": [
     "Falcon 9"
   ],
-  "comprobada": "Comparada con el directo de Starlink 15-18 y NROL-136",
+  "comprobada": "Ajustada con la media de Starlink 6 y 15 y comprobada con mas de 100 vuelos de 2025 y 2026. Lecturas de los directos: Flight Replay (Erik Hill, flightreplay.org, licencia MIT)",
   "carga_kg": 16000,
   "insercion_km": 138,
+  "insercion_tope_km": 163,
   "correccion_s": {
-    "meco": 4,
-    "sep": 4,
-    "ses1": 4,
-    "seco1": 5
+    "meco": 3,
+    "sep": 3,
+    "ses1": 3,
+    "seco1": 4
   },
-  "tiempos_tipicos": null,
+  "tiempos_tipicos": {
+    "barcaza": {
+      "maxq": 70,
+      "meco": 146,
+      "sep": 149,
+      "ses1": 156,
+      "fairing": 178,
+      "entry0": 361,
+      "seco1": 519
+    },
+    "base": {
+      "maxq": 64,
+      "meco": 134,
+      "sep": 138,
+      "ses1": 146,
+      "bb0": 151,
+      "fairing": 176,
+      "bb1": 205,
+      "entry0": 369,
+      "seco1": 504
+    }
+  },
   "motor": {
     "m1dry": 25600.0,
     "m1prop": 411000.0,
-    "m2dry": 4000.0,
-    "m2prop": 107500.0,
+    "m2dry": 3500.0,
+    "m2prop": 95000.0,
     "fairing": 1900.0,
-    "F1sl": 7607000.0,
-    "F1vac": 8227000.0,
+    "F1sl": 7748500.0,
+    "F1vac": 8380100.0,
     "isp1sl": 282,
     "isp1vac": 311,
     "F1eng": 845000.0,
-    "F2": 981000.0,
-    "isp2": 348,
+    "F2": 892600.0,
+    "isp2": 353.0,
     "Aref": 21.2,
-    "CdA_b": 18.82,
-    "entry_thr": 0.766,
-    "gmax": 3.909,
-    "bucket": 0.72,
-    "bucket_w": 20,
-    "b_off": 7,
-    "p0": 0.899,
+    "CdA_b": 23.66,
+    "entry_thr": 0.722,
+    "gmax": 3.856,
+    "bucket": 0.901,
+    "bucket_w": 14.0,
+    "b_off": 4.5,
+    "p0": 0.881,
+    "afloja": 0.067,
+    "cd": 2.3,
+    "alfa": 5.976,
+    "afloja_t": 17.5,
     "t_vert": 9,
-    "t_kick": 8
+    "t_kick": 8,
+    "m0": 550000.0,
+    "giro": 1.192,
+    "gmax2": 3.47,
+    "entrada_s": 22.4,
+    "m1sep": 51900.0,
+    "fr": 0.15,
+    "cd_baja": 1.5,
+    "aterriza": 0.9,
+    "base": {
+      "giro": 0.932,
+      "alfa": 2.87,
+      "carga": 9900.0,
+      "meta": {
+        "t": 133,
+        "h": 55.2,
+        "vz": 1061
+      },
+      "baja": 1.2,
+      "m1sep": 79600.0,
+      "entry_thr": 0.49,
+      "correccion_s": {
+        "bb0": 10.1,
+        "bb1": 1.4,
+        "entry0": 2.0
+      },
+      "entrada_s": 5.2
+    },
+    "meta": {
+      "t": 146,
+      "h": 56.8,
+      "vz": 941
+    },
+    "tripulado": {
+      "pot": 0.998,
+      "bucket": 0.727,
+      "bucket_w": 15.209,
+      "b_off": -4.103,
+      "afloja": 0.08,
+      "base": {
+        "giro": 0.602,
+        "alfa": 5.049,
+        "carga": 14800.0,
+        "meta": {
+          "t": 146,
+          "h": 65.6,
+          "vz": 1289
+        },
+        "baja": 1.2,
+        "m1sep": 79600.0,
+        "entry_thr": 0.49,
+        "correccion_s": {
+          "bb0": 10.1,
+          "bb1": 1.4,
+          "entry0": 2.0
+        },
+        "entrada_s": 5.2
+      }
+    }
   }
 }

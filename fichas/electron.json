@@ -3,25 +3,26 @@
   "coincide": [
     "Electron"
   ],
-  "comprobada": "Pendiente de comparar con un vuelo real",
+  "comprobada": "Ajustada con dos vuelos: LOX'd & Loaded (dic 2026) y Night Owls Never Sleep (nov 2026, lecturas de Flight Replay, flightreplay.org, licencia MIT)",
   "carga_kg": 250,
-  "insercion_km": 200,
+  "insercion_km": 199,
+  "apogeo_km": 500,
   "tiempos_tipicos": {
-    "maxq": 67,
+    "maxq": 68,
     "meco": 150,
     "sep": 153,
     "ses1": 156,
     "fairing": 190,
-    "seco1": 547
+    "seco1": 538
   },
   "motor": {
     "m1dry": 950,
-    "m1prop": 9250,
+    "m1prop": 8943,
     "m2dry": 250,
-    "m2prop": 2050,
+    "m2prop": 2402,
     "fairing": 44,
-    "F1sl": 210000.0,
-    "F1vac": 233000.0,
+    "F1sl": 194700.0,
+    "F1vac": 216000.0,
     "isp1vac": 311,
     "isp1sl": 280,
     "F2": 25800.0,
@@ -30,12 +31,12 @@
     "CdA_b": 2,
     "F1eng": 1,
     "entry_thr": 1,
-    "gmax": 7,
+    "gmax": 3.96,
     "bucket": 0.85,
     "bucket_w": 12,
     "b_off": 0,
     "t_vert": 8,
     "t_kick": 8,
-    "h_meco": 76
+    "h_meco": 67.6
   }
 }
