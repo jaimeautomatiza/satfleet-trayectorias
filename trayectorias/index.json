@@ -22,7 +22,7 @@
   },
   "935c53f8-218c-425f-9644-6d083e9aa2fc": {
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-   "net": "2026-12-30T18:21:00Z",
+   "net": "2027-01-02T17:38:00Z",
    "rocket": "Falcon 9 Block 5",
    "grade": "estimated",
    "file": "935c53f8-218c-425f-9644-6d083e9aa2fc.json",
@@ -42,13 +42,6 @@
   }
  },
  "missing": {
-  "113d7d42-1e9d-4431-87a7-ccdf61580f4e": {
-   "name": "Long March 2C | Unknown Payload",
-   "net": "2026-12-24T14:25:00Z",
-   "rocket": "Long March 2C",
-   "reason": "no se sabe la inclinacion de la orbita",
-   "sheet": false
-  },
   "517a5db1-26e7-499c-9b1b-67a81d88e7bd": {
    "name": "Long March 4B | Unknown Payload",
    "net": "2026-12-26T11:40:00Z",
@@ -70,19 +63,19 @@
    "reason": "solo tiene ficha automatica",
    "sheet": false
   },
-  "0825dab9-0f0f-4855-818e-3e88038d5799": {
-   "name": "Falcon 9 Block 5 | USSF-494",
-   "net": "2026-12-28T01:48:00Z",
-   "rocket": "Falcon 9 Block 5",
-   "reason": "no se sabe la inclinacion de la orbita",
-   "sheet": true
-  },
   "912a8aee-8fc2-47b4-81a5-040fa0e0a36f": {
    "name": "Vega-C | IRIDE 1",
    "net": "2026-12-28T09:44:25Z",
    "rocket": "Vega-C",
    "reason": "no se sabe la inclinacion de la orbita",
    "sheet": false
+  },
+  "0825dab9-0f0f-4855-818e-3e88038d5799": {
+   "name": "Falcon 9 Block 5 | USSF-494",
+   "net": "2026-12-30T01:20:00Z",
+   "rocket": "Falcon 9 Block 5",
+   "reason": "no se sabe la inclinacion de la orbita",
+   "sheet": true
   },
   "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49": {
    "name": "Falcon 9 Block 5 | NROL-195",
