@@ -2,7 +2,7 @@
  "launches": {
   "3cdb9dee-b5cb-406c-bbd1-06a219930fb7": {
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-26T20:00:00Z",
+   "net": "2026-12-26T20:07:45Z",
    "rocket": "Falcon 9 Block 5",
    "grade": "estimated",
    "file": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7.json",
@@ -32,13 +32,6 @@
   }
  },
  "missing": {
-  "517a5db1-26e7-499c-9b1b-67a81d88e7bd": {
-   "name": "Long March 4B | Unknown Payload",
-   "net": "2026-12-26T11:40:00Z",
-   "rocket": "Long March 4B",
-   "reason": "no se sabe la inclinacion de la orbita",
-   "sheet": false
-  },
   "fa12ae06-9a43-447b-836b-977e5a3fdc97": {
    "name": "Smart Dragon 3 | Geely Constellation Group 07?",
    "net": "2026-12-27T00:50:00Z",
