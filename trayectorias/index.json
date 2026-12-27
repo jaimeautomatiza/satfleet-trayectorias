@@ -1,15 +1,5 @@
 {
  "launches": {
-  "fa12ae06-9a43-447b-836b-977e5a3fdc97": {
-   "name": "Smart Dragon 3 | Geely Constellation Group 07?",
-   "net": "2026-12-27T00:50:00Z",
-   "rocket": "Smart Dragon 3",
-   "grade": "rough",
-   "file": "fa12ae06-9a43-447b-836b-977e5a3fdc97.json",
-   "hash": "46b7b1f7c4e60d83",
-   "image": "fa12ae06-9a43-447b-836b-977e5a3fdc97.jpg",
-   "imageHash": "44cb6ba03150abc7"
-  },
   "935c53f8-218c-425f-9644-6d083e9aa2fc": {
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
    "net": "2027-01-02T17:38:00Z",
@@ -19,6 +9,16 @@
    "hash": "12d20619576d761e",
    "image": "935c53f8-218c-425f-9644-6d083e9aa2fc.jpg",
    "imageHash": "98c539ce6375d683"
+  },
+  "fa12ae06-9a43-447b-836b-977e5a3fdc97": {
+   "name": "Smart Dragon 3 | Geely Constellation Group 07?",
+   "net": "2026-12-27T00:50:00Z",
+   "rocket": "Smart Dragon 3",
+   "grade": "rough",
+   "file": "fa12ae06-9a43-447b-836b-977e5a3fdc97.json",
+   "hash": "46b7b1f7c4e60d83",
+   "image": "fa12ae06-9a43-447b-836b-977e5a3fdc97.jpg",
+   "imageHash": "44cb6ba03150abc7"
   },
   "3cdb9dee-b5cb-406c-bbd1-06a219930fb7": {
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -32,13 +32,6 @@
   }
  },
  "missing": {
-  "fa12ae06-9a43-447b-836b-977e5a3fdc97": {
-   "name": "Smart Dragon 3 | Geely Constellation Group 07?",
-   "net": "2026-12-27T00:50:00Z",
-   "rocket": "Smart Dragon 3",
-   "reason": "solo tiene ficha automatica",
-   "sheet": false
-  },
   "5aa3575e-f3ff-48ec-969f-e7e4c669f866": {
    "name": "Electron | BlackSky Gen-3 7",
    "net": "2026-12-27T12:15:00Z",
