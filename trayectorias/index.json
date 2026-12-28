@@ -45,6 +45,13 @@
    "rocket": "Falcon 9 Block 5",
    "reason": "no se sabe la inclinacion de la orbita",
    "sheet": true
+  },
+  "21561fba-dc41-41b3-9d18-e13339fc3396": {
+   "name": "H3-30 | IGS Optical Time Diversification 1",
+   "net": "2027-01-10T23:00:00Z",
+   "rocket": "H3-30",
+   "reason": "no se sabe la inclinacion de la orbita",
+   "sheet": false
   }
  }
 }
