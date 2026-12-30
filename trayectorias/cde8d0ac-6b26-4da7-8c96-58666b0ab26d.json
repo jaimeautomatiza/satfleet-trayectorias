@@ -8,10 +8,10 @@
  "source": "SatFleet simulator (not telemetry)",
  "sheet": "Falcon 9 Block 5",
  "notes": [
-  "inclinacion de los vuelos anteriores de esta constelacion",
+  "inclinacion de los vuelos anteriores de nrol",
   "cronologia tipica del cohete, no la oficial de este vuelo"
  ],
- "inputHash": "db37cd9022424252",
+ "inputHash": "30b7e8d74746241d",
  "launchSite": {
   "name": "Space Launch Complex 4E",
   "locationName": "Vandenberg SFB, CA, USA",

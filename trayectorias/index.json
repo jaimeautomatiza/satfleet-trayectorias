@@ -6,9 +6,9 @@
    "rocket": "Falcon 9 Block 5",
    "grade": "estimated",
    "file": "0825dab9-0f0f-4855-818e-3e88038d5799.json",
-   "hash": "98e729381d124265",
+   "hash": "ac2aaed49e82a684",
    "image": "0825dab9-0f0f-4855-818e-3e88038d5799.jpg",
-   "imageHash": "df80b89b808d186b"
+   "imageHash": "94a6998326762d07"
   },
   "cde8d0ac-6b26-4da7-8c96-58666b0ab26d": {
    "name": "Falcon 9 Block 5 | NROL-159",
@@ -16,9 +16,345 @@
    "rocket": "Falcon 9 Block 5",
    "grade": "estimated",
    "file": "cde8d0ac-6b26-4da7-8c96-58666b0ab26d.json",
-   "hash": "db37cd9022424252",
+   "hash": "30b7e8d74746241d",
    "image": "cde8d0ac-6b26-4da7-8c96-58666b0ab26d.jpg",
-   "imageHash": "c464a9dfc527e727"
+   "imageHash": "5545a0794feb5b23"
+  },
+  "2827cda3-4066-4607-a3f5-2baac564cafd": {
+   "name": "Long March 12 | SatNet LEO Group TBD?",
+   "net": "2027-01-16T14:00:00Z",
+   "rocket": "Long March 12",
+   "grade": "rough",
+   "file": "2827cda3-4066-4607-a3f5-2baac564cafd.json",
+   "hash": "8a899eb0c96aea86",
+   "image": "2827cda3-4066-4607-a3f5-2baac564cafd.jpg",
+   "imageHash": "843d7108ef3764ab"
+  },
+  "07e945c1-2ec6-4d29-a500-1afbe920440f": {
+   "name": "Atlas V N22 | Starliner-1",
+   "net": "2027-01-19T19:35:00Z",
+   "rocket": "Atlas V N22",
+   "grade": "rough",
+   "file": "07e945c1-2ec6-4d29-a500-1afbe920440f.json",
+   "hash": "056a62a184786f7d",
+   "image": "07e945c1-2ec6-4d29-a500-1afbe920440f.jpg",
+   "imageHash": "3fde7b74730c880a"
+  },
+  "22e117bf-041c-49d5-9d09-7b180036e143": {
+   "name": "Ariane 62 | Metop-SG B1",
+   "net": "2027-01-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "Ariane 62",
+   "grade": "rough",
+   "file": "22e117bf-041c-49d5-9d09-7b180036e143.json",
+   "hash": "a8751eda119a3ed8",
+   "image": "22e117bf-041c-49d5-9d09-7b180036e143.jpg",
+   "imageHash": "fbfa2be7482839e3"
+  },
+  "c277ebf9-3ce3-49d6-b212-2f350a2b89ee": {
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+   "net": "2027-01-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "Falcon 9 Block 5",
+   "grade": "estimated",
+   "file": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee.json",
+   "hash": "1f70fa45eccde356",
+   "image": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee.jpg",
+   "imageHash": "d48b9fbb8343a57e"
+  },
+  "602dd99f-c8da-43cb-b984-424ce57a50de": {
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-06)",
+   "net": "2027-01-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "Falcon 9 Block 5",
+   "grade": "estimated",
+   "file": "602dd99f-c8da-43cb-b984-424ce57a50de.json",
+   "hash": "1f70fa45eccde356",
+   "image": "602dd99f-c8da-43cb-b984-424ce57a50de.jpg",
+   "imageHash": "dcf9427c1a56c0dd"
+  },
+  "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49": {
+   "name": "Falcon 9 Block 5 | NROL-195",
+   "net": "2027-01-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "Falcon 9 Block 5",
+   "grade": "estimated",
+   "file": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49.json",
+   "hash": "30b7e8d74746241d",
+   "image": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49.jpg",
+   "imageHash": "c1adccb039958705"
+  },
+  "935c53f8-218c-425f-9644-6d083e9aa2fc": {
+   "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+   "net": "2027-01-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "Falcon 9 Block 5",
+   "grade": "estimated",
+   "file": "935c53f8-218c-425f-9644-6d083e9aa2fc.json",
+   "hash": "e761579d2f5f2c75",
+   "image": "935c53f8-218c-425f-9644-6d083e9aa2fc.jpg",
+   "imageHash": "a86c9638eddaa8a4"
+  },
+  "edede59d-b2c5-4596-8f5a-78230d7aca4b": {
+   "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
+   "net": "2027-01-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "Starship V3",
+   "grade": "estimated",
+   "file": "edede59d-b2c5-4596-8f5a-78230d7aca4b.json",
+   "hash": "8bf8744570a7102f",
+   "image": "edede59d-b2c5-4596-8f5a-78230d7aca4b.jpg",
+   "imageHash": "b6da0defec26ffb7"
+  },
+  "cb0c27fd-496c-4f74-aa04-9c0e5af33e3c": {
+   "name": "Epsilon S | Demo Flight",
+   "net": "2027-02-01T03:30:00Z",
+   "rocket": "Epsilon S",
+   "grade": "rough",
+   "file": "cb0c27fd-496c-4f74-aa04-9c0e5af33e3c.json",
+   "hash": "8c085b65a61a5bd8",
+   "image": "cb0c27fd-496c-4f74-aa04-9c0e5af33e3c.jpg",
+   "imageHash": "4c17c961d086d1ca"
+  },
+  "d1a3807e-f304-467c-a095-e08b86924347": {
+   "name": "Firefly Alpha Block 2 | QuickSounder",
+   "net": "2027-02-15T00:00:00Z",
+   "rocket": "Firefly Alpha Block 2",
+   "grade": "rough",
+   "file": "d1a3807e-f304-467c-a095-e08b86924347.json",
+   "hash": "a9446310db655ea4",
+   "image": "d1a3807e-f304-467c-a095-e08b86924347.jpg",
+   "imageHash": "8e0ade55419dbd30"
+  },
+  "2cbdca30-7ede-47c3-bc09-61edc815dfb8": {
+   "name": "H3-22 | JSDF SDA satellite",
+   "net": "2027-02-27T06:50:00Z",
+   "rocket": "H3-22",
+   "grade": "rough",
+   "file": "2cbdca30-7ede-47c3-bc09-61edc815dfb8.json",
+   "hash": "0a593facbf9ff920",
+   "image": "2cbdca30-7ede-47c3-bc09-61edc815dfb8.jpg",
+   "imageHash": "c319723cf1dc6cc2"
+  },
+  "0b85fcca-5252-48d7-9ccb-c10b1da9d183": {
+   "name": "Ariane 62 | Galileo L15 (FOC FM28 & FM31)",
+   "net": "2027-02-28T00:00:00Z",
+   "aprox": true,
+   "rocket": "Ariane 62",
+   "grade": "rough",
+   "file": "0b85fcca-5252-48d7-9ccb-c10b1da9d183.json",
+   "hash": "debbf8e23c2e2317",
+   "image": "0b85fcca-5252-48d7-9ccb-c10b1da9d183.jpg",
+   "imageHash": "df8fcbb3617a531b"
+  },
+  "8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2": {
+   "name": "Falcon 9 Block 5 | SICRAL 3A",
+   "net": "2027-02-28T00:00:00Z",
+   "aprox": true,
+   "rocket": "Falcon 9 Block 5",
+   "grade": "estimated",
+   "file": "8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2.json",
+   "hash": "ae37946261721dfa",
+   "image": "8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2.jpg",
+   "imageHash": "e9d9032ba02030b9"
+  },
+  "22023c17-c196-4b56-bfd4-7fc5e9db84c0": {
+   "name": "Falcon 9 Block 5 | Transporter 19 (Dedicated SSO Rideshare)",
+   "net": "2027-02-28T00:00:00Z",
+   "aprox": true,
+   "rocket": "Falcon 9 Block 5",
+   "grade": "estimated",
+   "file": "22023c17-c196-4b56-bfd4-7fc5e9db84c0.json",
+   "hash": "d84b92a78c46e530",
+   "image": "22023c17-c196-4b56-bfd4-7fc5e9db84c0.jpg",
+   "imageHash": "890181fa1341ba3c"
+  },
+  "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67": {
+   "name": "Falcon Heavy | Griffin Mission One",
+   "net": "2027-02-28T00:00:00Z",
+   "aprox": true,
+   "rocket": "Falcon Heavy",
+   "grade": "rough",
+   "file": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67.json",
+   "hash": "b40655aba1b764ee",
+   "image": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67.jpg",
+   "imageHash": "f1d386761a854de6"
+  },
+  "a5e81552-ecdd-4d89-b6bd-b594e22ca891": {
+   "name": "New Glenn | Raven-1",
+   "net": "2027-02-28T00:00:00Z",
+   "aprox": true,
+   "rocket": "New Glenn",
+   "grade": "estimated",
+   "file": "a5e81552-ecdd-4d89-b6bd-b594e22ca891.json",
+   "hash": "b134530fb734b558",
+   "image": "a5e81552-ecdd-4d89-b6bd-b594e22ca891.jpg",
+   "imageHash": "6e81695e1f6a3f09"
+  },
+  "a5556e79-a01f-48c6-b822-69bbadb4460d": {
+   "name": "Falcon 9 Block 5 | Crew-14",
+   "net": "2027-03-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "Falcon 9 Block 5",
+   "grade": "estimated",
+   "file": "a5556e79-a01f-48c6-b822-69bbadb4460d.json",
+   "hash": "96d9f5b1abda10b3",
+   "image": "a5556e79-a01f-48c6-b822-69bbadb4460d.jpg",
+   "imageHash": "601fa82dcd220a00"
+  },
+  "0c69c87a-a253-4cdd-b83f-f434ff0f666b": {
+   "name": "Soyuz 2.1a | Soyuz MS-30",
+   "net": "2027-03-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "Soyuz 2.1a",
+   "grade": "estimated",
+   "file": "0c69c87a-a253-4cdd-b83f-f434ff0f666b.json",
+   "hash": "0e2c463a545f9baa",
+   "image": "0c69c87a-a253-4cdd-b83f-f434ff0f666b.jpg",
+   "imageHash": "adf6dca87502ebfa"
+  },
+  "c73425e7-d668-4b80-b123-39cff09b31d7": {
+   "name": "Ariane 62 | Galileo L16 (FOC FM29 & FM30)",
+   "net": "2027-03-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "Ariane 62",
+   "grade": "rough",
+   "file": "c73425e7-d668-4b80-b123-39cff09b31d7.json",
+   "hash": "debbf8e23c2e2317",
+   "image": "c73425e7-d668-4b80-b123-39cff09b31d7.jpg",
+   "imageHash": "c2b77226c3115366"
+  },
+  "eda0f3bb-3a5e-438f-bdba-9dab2a86c281": {
+   "name": "Electron | TSIS-2",
+   "net": "2027-03-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "Electron",
+   "grade": "estimated",
+   "file": "eda0f3bb-3a5e-438f-bdba-9dab2a86c281.json",
+   "hash": "5529671d2ac791eb",
+   "image": "eda0f3bb-3a5e-438f-bdba-9dab2a86c281.jpg",
+   "imageHash": "a9020d2d34c8cb03"
+  },
+  "9bfa0324-db74-444f-8dc3-1c7d373ca659": {
+   "name": "Falcon 9 Block 5 | 5x Astranis MicroGEO",
+   "net": "2027-03-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "Falcon 9 Block 5",
+   "grade": "estimated",
+   "file": "9bfa0324-db74-444f-8dc3-1c7d373ca659.json",
+   "hash": "ae37946261721dfa",
+   "image": "9bfa0324-db74-444f-8dc3-1c7d373ca659.jpg",
+   "imageHash": "d688a650906d75a0"
+  },
+  "11b218b1-5e40-4b9d-854e-50320299239d": {
+   "name": "Falcon 9 Block 5 | BlueBird 14-16 (Block 2 #9-11)",
+   "net": "2027-03-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "Falcon 9 Block 5",
+   "grade": "estimated",
+   "file": "11b218b1-5e40-4b9d-854e-50320299239d.json",
+   "hash": "85585cc98b4794ca",
+   "image": "11b218b1-5e40-4b9d-854e-50320299239d.jpg",
+   "imageHash": "899a3d63b0dca3d6"
+  },
+  "e61d353c-db55-4a57-8184-0fab187231e6": {
+   "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
+   "net": "2027-03-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "Falcon 9 Block 5",
+   "grade": "estimated",
+   "file": "e61d353c-db55-4a57-8184-0fab187231e6.json",
+   "hash": "1c94159da3a68bb4",
+   "image": "e61d353c-db55-4a57-8184-0fab187231e6.jpg",
+   "imageHash": "a8c8d5c5ca0b8b57"
+  },
+  "4cc61288-6f94-41de-8fd5-7fe4d72aedfb": {
+   "name": "Falcon 9 Block 5 | Haven-1",
+   "net": "2027-03-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "Falcon 9 Block 5",
+   "grade": "estimated",
+   "file": "4cc61288-6f94-41de-8fd5-7fe4d72aedfb.json",
+   "hash": "84953a867fd08cff",
+   "image": "4cc61288-6f94-41de-8fd5-7fe4d72aedfb.jpg",
+   "imageHash": "59003f9a61f68a32"
+  },
+  "0c26b3d4-43e3-4c1a-8976-592ff319bc51": {
+   "name": "Falcon 9 Block 5 | Nova-C IM-3",
+   "net": "2027-03-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "Falcon 9 Block 5",
+   "grade": "estimated",
+   "file": "0c26b3d4-43e3-4c1a-8976-592ff319bc51.json",
+   "hash": "ae37946261721dfa",
+   "image": "0c26b3d4-43e3-4c1a-8976-592ff319bc51.jpg",
+   "imageHash": "a73ea4daa9ce9231"
+  },
+  "bb34dbf6-9b46-400a-94d6-a0b6dbd6cb03": {
+   "name": "Falcon 9 Block 5 | WSF-M2 & BLAZE-2 (USSF-178)",
+   "net": "2027-03-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "Falcon 9 Block 5",
+   "grade": "estimated",
+   "file": "bb34dbf6-9b46-400a-94d6-a0b6dbd6cb03.json",
+   "hash": "55b84438e2435f13",
+   "image": "bb34dbf6-9b46-400a-94d6-a0b6dbd6cb03.jpg",
+   "imageHash": "bf7813f5458f0469"
+  },
+  "dfac5ab7-7017-454f-b6cf-eeed277a97b5": {
+   "name": "LVM-3 | Gaganyaan-1",
+   "net": "2027-03-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "Launch Vehicle Mark-3 (GSLV Mk III)",
+   "grade": "rough",
+   "file": "dfac5ab7-7017-454f-b6cf-eeed277a97b5.json",
+   "hash": "b794abffad3207ac",
+   "image": "dfac5ab7-7017-454f-b6cf-eeed277a97b5.jpg",
+   "imageHash": "f73d6d96cebfafd7"
+  },
+  "f0460950-3cb6-4889-8cbe-707f063d0565": {
+   "name": "New Glenn | BlueBird 17-19 (Block 2 #12-14)",
+   "net": "2027-03-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "New Glenn",
+   "grade": "estimated",
+   "file": "f0460950-3cb6-4889-8cbe-707f063d0565.json",
+   "hash": "9c1de9064282e9bc",
+   "image": "f0460950-3cb6-4889-8cbe-707f063d0565.jpg",
+   "imageHash": "8f31a6316ae2d30e"
+  },
+  "90232cff-15ff-4755-8a56-4ed544767665": {
+   "name": "PSLV-XL | EOS-10 (Oceansat-3A)",
+   "net": "2027-03-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "PSLV XL",
+   "grade": "rough",
+   "file": "90232cff-15ff-4755-8a56-4ed544767665.json",
+   "hash": "f3b958d4c6e8a0a6",
+   "image": "90232cff-15ff-4755-8a56-4ed544767665.jpg",
+   "imageHash": "ad9d51ab1ba4c475"
+  },
+  "b5a9bccb-30d7-4af6-8ad1-fabb563be53c": {
+   "name": "PSLV-XL | TDS-01",
+   "net": "2027-03-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "PSLV XL",
+   "grade": "rough",
+   "file": "b5a9bccb-30d7-4af6-8ad1-fabb563be53c.json",
+   "hash": "3ec94fac43689303",
+   "image": "b5a9bccb-30d7-4af6-8ad1-fabb563be53c.jpg",
+   "imageHash": "0d0aaf7b8a93242a"
+  },
+  "dff42a2e-f047-48d7-b260-3888d3a4fe33": {
+   "name": "Spectrum | AT-Astra and Others (Spectrum Flight 3)",
+   "net": "2027-03-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "Spectrum",
+   "grade": "rough",
+   "file": "dff42a2e-f047-48d7-b260-3888d3a4fe33.json",
+   "hash": "d4b448c6b69ba866",
+   "image": "dff42a2e-f047-48d7-b260-3888d3a4fe33.jpg",
+   "imageHash": "4aa642aa717ea7fb"
   }
  },
  "missing": {
@@ -26,6 +362,83 @@
    "name": "H3-30 | IGS Optical Time Diversification 1",
    "net": "2027-01-10T23:00:00Z",
    "rocket": "H3-30",
+   "reason": "no se sabe la inclinacion de la orbita",
+   "sheet": false
+  },
+  "7149bbf6-bf27-4115-bb19-8c7c7b93fad9": {
+   "name": "KAIROS | JSDF SDA Demonstration satellite",
+   "net": "2027-01-22T06:00:00Z",
+   "rocket": "Kii-based Advanced & Instant ROcket System",
+   "reason": "no hay ni peso ni empuje",
+   "sheet": false
+  },
+  "0d6ad64c-3aed-4041-b095-e1d951bc6d29": {
+   "name": "Electron | Aspera",
+   "net": "2027-01-29T00:00:00Z",
+   "rocket": "Electron",
+   "reason": "no se sabe la inclinacion de la orbita",
+   "sheet": true
+  },
+  "e59ff9a4-f72f-4841-8546-3c94346ecdba": {
+   "name": "SSLV | AayulSAT-1A & others",
+   "net": "2027-01-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "SSLV",
+   "reason": "no se sabe la inclinacion de la orbita",
+   "sheet": false
+  },
+  "3ac1bd74-bf9a-4afe-ae00-3e1d180142dd": {
+   "name": "Astra Rocket 4 | Maiden Flight",
+   "net": "2027-01-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "Astra Rocket 4",
+   "reason": "no se sabe la inclinacion de la orbita",
+   "sheet": false
+  },
+  "2cbdca30-7ede-47c3-bc09-61edc815dfb8": {
+   "name": "H3-22 | JSDF SDA satellite",
+   "net": "2027-02-27T06:50:00Z",
+   "rocket": "H3-22",
+   "reason": "solo tiene ficha automatica",
+   "sheet": false
+  },
+  "304b8810-9c89-47ee-a21a-05559fcf14af": {
+   "name": "Eris-1 | Flight Two",
+   "net": "2027-03-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "Eris Block 1",
+   "reason": "no se sabe la inclinacion de la orbita",
+   "sheet": false
+  },
+  "dfac5ab7-7017-454f-b6cf-eeed277a97b5": {
+   "name": "LVM-3 | Gaganyaan-1",
+   "net": "2027-03-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "Launch Vehicle Mark-3 (GSLV Mk III)",
+   "reason": "solo tiene ficha automatica",
+   "sheet": false
+  },
+  "98ec4234-8c4e-4365-b6c5-6b89da53f8dd": {
+   "name": "New Glenn | Blue Moon Pathfinder",
+   "net": "2027-03-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "New Glenn",
+   "reason": "no se sabe la inclinacion de la orbita",
+   "sheet": false
+  },
+  "260a062e-ddff-410f-a17a-cc3241a5df47": {
+   "name": "Nova | AstroForge Autonomy-1 (Demo Flight)",
+   "net": "2027-03-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "Nova",
+   "reason": "no se sabe la inclinacion de la orbita",
+   "sheet": false
+  },
+  "cf2647a7-e99a-4cbe-acab-a206a2f2fc3a": {
+   "name": "Vikram-I | NILA III & SCOPE",
+   "net": "2027-03-31T00:00:00Z",
+   "aprox": true,
+   "rocket": "Vikram-I",
    "reason": "no se sabe la inclinacion de la orbita",
    "sheet": false
   }
