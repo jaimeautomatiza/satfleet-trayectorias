@@ -1,6 +1,6 @@
 """A que orbita va y hacia donde sale. Si no se sabe con seguridad, lo dice: no se inventa.
 
-Orden: datos a mano > inclinacion escrita en Space Devs > constelaciones conocidas > tipo de orbita > vuelos anteriores (aprender.py)
+Orden: datos a mano > inclinacion escrita en Space Devs > reglas fijas > vuelos anteriores (aprender.py) > constelaciones conocidas
 """
 import json
 import os
@@ -30,7 +30,8 @@ def orbita(nombre, orbita_abrev, lat, base, texto='', cohete='', memoria=None):
     """-> dict(inc, sur, ins_km, apo_km, avisos) o (None, motivo)"""
     n, b, o = nombre.lower(), base.lower(), (orbita_abrev or '').upper(); todo = ' '.join((n+' '+(texto or '')).lower().split())
     av, ins, apo = [], 200., 300.
-    polar_sur = not any(k in b for k in AL_NORTE); alta = o in ('GTO', 'GSTO', 'GEO', 'GSO') or o in ('TLI', 'HCO', 'L1', 'L2', 'LO') and any(k in b for k in ('cape', 'kennedy')); c = None if alta else next((c for c in CONST if re.search(c['busca'], todo) and c.get('base', '') in b), None); e = None if alta else escrita(texto)
+    polar_sur = not any(k in b for k in AL_NORTE); alta = o in ('GTO', 'GSTO', 'GEO', 'GSO') or o in ('TLI', 'HCO', 'L1', 'L2', 'LO') and any(k in b for k in ('cape', 'kennedy')); ap, por = (None, None) if alta or not memoria else aprender.predecir(memoria, cohete, nombre.split('|')[-1].strip(), base, o)
+    c = None if alta or por and ap is None else next((c for c in CONST if re.search(c['busca'], todo) and c.get('base', '') in b and c.get('orbita', o) == o), None); e = None if alta else escrita(texto)
     g = re.search(r'starlink group (\d+)', n); inc = STARLINK.get(int(g.group(1))) if g else None
     if e is not None and not g: inc, sur = e, hacia(e, lat, b); av.append('inclinacion escrita en Space Devs')
     elif g and inc is not None and 'starship' not in n:
@@ -42,22 +43,19 @@ def orbita(nombre, orbita_abrev, lat, base, texto='', cohete='', memoria=None):
         inc, sur = 51.64, False
     elif re.search(r'shenzhou|tianzhou|mengzhou', n): inc, sur = 41.5, False
     elif re.search(r'amazon leo|kuiper', n): inc, sur, ins, apo = 51.9, False, 200., 465.
-    elif re.search(r'satnet|guowang', n):
+    elif re.search(r'(satnet leo|guowang) group', n):
         # Larga Marcha 12 y 8A -> 50 grados; 5B y 6A -> 86,5 (asi han ido los grupos anteriores)
         inc = 50. if re.search(r'long march (12|8)', n) else 86.5
         sur = True; av.append('inclinacion de los grupos anteriores')
     elif re.search(r'geely|geesat', n): inc, sur, apo = 50., True, 600.; av.append('inclinacion de los grupos anteriores')
     elif 'oneweb' in n: inc, sur = 87.9, polar_sur
+    elif ap is not None: inc = ap; sur = hacia(inc, lat, b); apo = 500. if inc > 60 else 300.; av.append(por)
     elif c: inc = c['inc']; sur = hacia(inc, lat, b); apo = 500. if inc > 60 else 300.; av.append('inclinacion de los vuelos anteriores de esta constelacion')
     elif o == 'SSO' or re.search(r'sun.?synch', todo): inc, sur, apo = 97.6, polar_sur, 500.
     elif alta:
         inc, sur, ins, apo = max(abs(lat) + .05, 5.5), False, 185., 230.
         av.append('solo hasta la orbita de espera')
-    else:
-        inc, por = aprender.predecir(memoria, cohete, nombre.split('|')[-1].strip(), base, o) if memoria else (None, None)
-        if inc is not None: sur = hacia(inc, lat, b); apo = 500. if inc > 60 else 300.; av.append(por)
-        elif o == 'PO': inc, sur, apo = 90., polar_sur, 500.; av.append('inclinacion polar supuesta')
-        else: return None, 'no se sabe la inclinacion de la orbita'
+    else: return None, 'no se sabe la inclinacion de la orbita'
     if o == 'MEO' or o == 'ELLIPTICAL': ins, apo = 190., 250.; av.append('solo hasta la orbita de espera')
     if min(inc, 180 - inc) < abs(lat)+.05: inc = abs(lat) + .05 if inc < 90 else 179.95-abs(lat)      # desde una base no se puede ir a menos que su latitud
     return dict(inc=inc, sur=sur, ins_km=ins, apo_km=apo, avisos=av), ''

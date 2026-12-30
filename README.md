@@ -6,7 +6,7 @@ Calcula por dónde va a pasar cada cohete y lo guarda en un archivo por vuelo. S
 
 ## Qué hace solo, cada 2 horas
 
-1. Mira en The Space Devs los lanzamientos de los próximos 14 días.
+1. Mira en The Space Devs los lanzamientos de los próximos 4 meses (50 como mucho), también los que aún no tienen día.
 2. Decide a qué órbita va cada uno.
 3. Simula el vuelo y guarda el resultado en `trayectorias/`.
 4. Dibuja la imagen que sale al compartir ese lanzamiento.
@@ -15,7 +15,7 @@ Calcula por dónde va a pasar cada cohete y lo guarda en un archivo por vuelo. S
 
 ## Cómo decide la órbita
 
-Por este orden: `datos_a_mano.json`, lo que ponga Space Devs, `constelaciones.json`, el tipo de órbita y, por último, los vuelos anteriores (`historial.json`). Para deducirla de los anteriores tienen que coincidir los dos últimos de la misma familia, o casi todos los de ese cohete desde esa base. Si no, no dibuja nada.
+Por este orden: `datos_a_mano.json`, lo que ponga Space Devs, reglas fijas (Starlink, estación espacial, heliosíncronas...), los vuelos anteriores (`historial.json`) y, por último, `constelaciones.json`. Para deducirla de los anteriores tienen que coincidir los dos últimos de la misma familia, o casi todos los de ese cohete desde esa base. Si no, no dibuja nada.
 
 ## Cómo simula cada cohete
 
@@ -28,7 +28,7 @@ Por este orden: `datos_a_mano.json`, lo que ponga Space Devs, `constelaciones.js
 | 37 cohetes de `cohetes.json` | Física de su ficha pública y subida de cohetes parecidos | `rough` |
 | Cualquier otro | Ficha con proporciones normales | `rough` |
 
-Si la dirección se ha deducido sola de vuelos anteriores, la etiqueta es `rough` aunque el cohete sea bueno.
+Si la dirección sale solo de la costumbre de ese cohete en esa base, la etiqueta es `rough` aunque el cohete sea bueno.
 
 ## Carpetas
 

@@ -28,6 +28,6 @@ assert P('Electron', 'E (StriX Launch 15)', MH, 'LEO') is None                 #
 assert P('Electron', 'F (BlackSky Gen-3 6)', MH, 'LEO') is None                # un solo hermano no basta
 assert escrita('satellites to a 53 degree inclination orbit') == 53 and escrita('Orbit with an inclination of 97.4 degrees') == 97.4 and escrita('a 500 km orbit') is None
 O = orbita('Long March 6A | Yaogan 50-06', 'LEO', 38.86, 'Taiyuan')[0]; assert O['inc'] > 140 and O['sur']
-assert orbita('Falcon 9 | NROL-77', 'LEO', 28.56, 'Cape Canaveral SFS')[0] is None
+assert orbita('Falcon 9 | NROL-77', 'LEO', 28.56, 'Baikonur')[0] is None
 assert orbita('Falcon 9 | Starlink Group 6-1', 'LEO', 28.56, 'Cape Canaveral')[0]['inc'] == 43
 print('Todo bien')

@@ -130,16 +130,16 @@ def _acuerdo(v, tol=1.):
 
 
 def predecir(H, cohete, mision, base, orbita_abrev):
-    """-> (inclinacion, explicacion) o (None, None)"""
+    """-> (inclinacion, explicacion), (None, motivo) si los vuelos hermanos se contradicen, o (None, None) si no hay nada"""
     V = sorted((x for x in H['vuelos'].values() if 'inc' in x), key=lambda x: x['net'], reverse=True); b = base.split(',')[0].lower(); G = ('GTO', 'GSTO', 'GEO', 'GSO'); r = cohete.lower()
+    o = orbita_abrev or ''; aqui = lambda x: x['b'].split(',')[0].lower() == b
     for f in dict.fromkeys(familias(mision)):
         W = [x for x in V if f in familias(x['m']) and x['o'] not in G]
-        for S in ([x for x in W if x['b'].split(',')[0].lower() == b and x['r'].lower() == r], [x for x in W if x['b'].split(',')[0].lower() == b], W):      # mejor con el mismo cohete y desde la misma base
+        for S in ([x for x in W if aqui(x) and x['o'] == o and x['r'].lower() == r], [x for x in W if aqui(x) and x['o'] == o], [x for x in W if x['o'] == o and f not in ('nrol', 'ussf')]):      # siempre el mismo tipo de orbita; mejor con el mismo cohete y desde la misma base
             i = _acuerdo([x['inc'] for x in S])
             if i is not None: return i, f'inclinacion de los vuelos anteriores de {f}'
-            if len(S) >= 2: break                                       # hay hermanos, pero no coinciden: no se inventa
-        else: continue
-        return None, None
+            if len(S) >= 2: return None, 'los vuelos anteriores no coinciden'                      # hay hermanos, pero cada uno fue a un sitio: no se inventa
+    if re.match(r'falcon 9|electron', r): return None, None         # llevan de todo a todas partes: su costumbre no dice nada
     S = [x['inc'] for x in V if x['r'].lower() == r and x['b'].split(',')[0].lower() == b and x['o'] == (orbita_abrev or '') and x['o'] not in G][:6]
     if len(S) >= 4:
         m = statistics.median(S)

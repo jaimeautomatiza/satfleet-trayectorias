@@ -27,8 +27,8 @@ def anotar(vuelos, falta, carpeta, memoria, red=True):
     ahora = dt.datetime.now(dt.timezone.utc); N = leer(ARCHIVO, {'mirado': '', 'vuelos': {}}); V = N['vuelos']
     for i, d in {**vuelos, **falta}.items():                                 # se apunta mientras esta pendiente: vale lo ultimo previsto antes de despegar
         if fecha(d['net']) < ahora-dt.timedelta(hours=1): continue
-        a = os.path.join(carpeta, i+'.json'); V[i] = dict(n=d['name'], net=d['net'], c=d.get('grade') or '', **({'por': d['reason']} if 'grade' not in d else resumen(leer(a, None)) if os.path.exists(a) else {}))
-    for i in [i for i, x in V.items() if i not in vuelos and i not in falta and fecha(x['net']) > ahora]: del V[i]             # se retraso mas de dos semanas
+        a = os.path.join(carpeta, i+'.json'); V[i] = dict(n=d['name'], net=d['net'], c=d.get('grade') or '', **({'aprox': True} if d.get('aprox') else {}), **({'por': d['reason']} if 'grade' not in d else resumen(leer(a, None)) if os.path.exists(a) else {}))
+    for i in [i for i, x in V.items() if i not in vuelos and i not in falta and fecha(x['net']) > ahora]: del V[i]             # se retraso mucho
     H = list((memoria or {}).get('vuelos', {}).values())
     for x in V.values():                                                     # inclinacion de verdad
         if 'inc_real' in x or fecha(x['net']) > ahora: continue
@@ -58,6 +58,6 @@ def estado(V, ahora):
         q = [x['fallo_km'] for x in H if 'fallo_km' in x]
         if q: s += [f'- **Fallo medio de altura:** {np.mean(q):.1f} km en {len(q)} vuelos con lecturas del directo']
         s += ['']
-    s += ['## Proximos', '', '| Fecha (UTC) | Vuelo | Trayectoria | Motivo |', '|---|---|---|---|']+[f"| {x['net'][:16].replace('T', ' ')} | {x['n'].replace('|', '-')} | {nom[x['c']]} | {x.get('por', '')} |" for x in P]
+    s += ['## Proximos', '', '| Fecha (UTC) | Vuelo | Trayectoria | Motivo |', '|---|---|---|---|']+[f"| {x['net'][:7]+' (sin dia)' if x.get('aprox') else x['net'][:16].replace('T', ' ')} | {x['n'].replace('|', '-')} | {nom[x['c']]} | {x.get('por', '')} |" for x in P]
     if H: s += ['', '## Ultimos', '', '| Fecha | Vuelo | Trayectoria | Inclinacion prevista / real | Fallo de altura |', '|---|---|---|---|---|']+[f"| {x['net'][:10]} | {x['n'].replace('|', '-')} | {nom[x['c']]} | {x.get('inc', '-')} / {x.get('inc_real', '-')} | {str(x['fallo_km'])+' km' if 'fallo_km' in x else '-'} |" for x in sorted(H, key=lambda x: x['net'], reverse=True)[:40]]
     with open(os.path.join(RAIZ, 'ESTADO.md'), 'w', encoding='utf-8') as f: f.write('\n'.join(s)+'\n')

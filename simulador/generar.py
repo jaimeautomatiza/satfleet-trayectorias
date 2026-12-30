@@ -25,7 +25,7 @@ from volar import volar                                        # noqa: E402
 try: from imagen import dibujar                                # noqa: E402
 except ImportError: dibujar = None                             # sin Pillow no hay imagen, pero todo lo demas funciona
 
-SAL = os.path.join(RAIZ, 'trayectorias'); VERSION = 3; DIBUJO = 2; DIAS = 14
+SAL = os.path.join(RAIZ, 'trayectorias'); VERSION = 3; DIBUJO = 2; DIAS = 120
 SIN_AUTOMATICA = ('haste', 'new shepard', 'suborbital')         # no van a orbita
 leer = lambda p, d=None: json.load(open(p, encoding='utf-8')) if os.path.exists(p) else d
 
@@ -130,12 +130,11 @@ def main():
     ahora = dt.datetime.now(dt.timezone.utc)
     for l in ls:
         i = l['id']; prec = ((l.get('net_precision') or {}).get('abbrev') or '').upper()
-        if prec in ('M', 'Q1', 'Q2', 'Q3', 'Q4', 'H1', 'H2', 'Y', 'FY'): continue      # fecha sin concretar
-        base = dict(name=l['name'], net=l['net'])
+        base = dict(name=l['name'], net=l['net'], **({'aprox': True} if prec in ('M', 'Q1', 'Q2', 'Q3', 'Q4', 'H1', 'H2', 'Y', 'FY') else {}))      # aprox: aun no hay dia
         try:
             p, por, coh, tiene = preparar(l, fichas, mano, cohetes, memoria)
             if p is None: falta[i] = dict(base, rocket=coh, reason=por, sheet=tiene); print('SIN  ', l['name'], '->', por, flush=True); continue
-            if any('habitual de este cohete' in a or a.startswith('inclinacion de los vuelos anteriores de ') and 'esta constelacion' not in a for a in p['avisos']): p['grado'] = 'rough'      # direccion deducida sola: se avisa en la web
+            if any('habitual de este cohete' in a for a in p['avisos']): p['grado'] = 'rough'      # direccion deducida sola: se avisa en la web
             firma = hashlib.sha256(json.dumps([VERSION, p], sort_keys=True).encode()).hexdigest()[:16]; arch = os.path.join(SAL, i + '.json')
             if (leer(arch) or {}).get('inputHash') != firma:
                 if hasattr(signal, 'SIGALRM'): signal.signal(signal.SIGALRM, _tarde); signal.alarm(600)
@@ -183,7 +182,7 @@ def avisar(falta):
     """Deja aviso.md solo con lo que no se haya avisado ya. GitHub lo convierte en un correo."""
     p = os.path.join(RAIZ, 'avisados.json'); ya = leer(p, {}); n = {}
     for i, d in falta.items():
-        if d['reason'].startswith(('no se', 'este cohete', 'todavia')): continue      # secreto, suborbital o sin publicar: no puedes hacer nada
+        if d['reason'].startswith(('no se', 'este cohete', 'todavia', 'solo tiene')): continue      # secreto, suborbital o sin publicar: no puedes hacer nada
         k = i if d['sheet'] or d['reason'].startswith('error') else 'cohete: ' + d['rocket']      # cohete sin ficha: se avisa una sola vez
         if ya.get(k) != d['reason']: ya[k] = d['reason']; n[k] = d
     guardar(p, ya)
