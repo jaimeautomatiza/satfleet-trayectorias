@@ -6,7 +6,9 @@ Lo escribe el robot. No hace falta tocarlo.
 
 | Fecha (UTC) | Vuelo | Trayectoria | Motivo |
 |---|---|---|---|
-| 2027-01-04 00:11 | Falcon 9 Block 5 - USSF-494 | buena |  |
+| 2027-01-07 23:49 | Falcon 9 Block 5 - Amazon Leo (LF-05) | buena |  |
+| 2027-01-08 23:02 | Falcon 9 Block 5 - USSF-494 | buena |  |
+| 2027-01-10 02:45 | Falcon 9 Block 5 - USSF-xxx ("R-10") | buena |  |
 | 2027-01-10 23:00 | H3-30 - IGS Optical Time Diversification 1 | sin trayectoria | no se sabe la inclinacion de la orbita |
 | 2027-01-12 18:20 | Falcon 9 Block 5 - NROL-159 | buena |  |
 | 2027-01-16 14:00 | Long March 12 - SatNet LEO Group TBD? | aproximada |  |
@@ -14,7 +16,6 @@ Lo escribe el robot. No hace falta tocarlo.
 | 2027-01-22 06:00 | KAIROS - JSDF SDA Demonstration satellite | sin trayectoria | no hay ni peso ni empuje |
 | 2027-01-29 00:00 | Electron - Aspera | sin trayectoria | no se sabe la inclinacion de la orbita |
 | 2027-01 (sin dia) | Ariane 62 - Metop-SG B1 | aproximada |  |
-| 2027-01 (sin dia) | Falcon 9 Block 5 - Amazon Leo (LF-05) | buena |  |
 | 2027-01 (sin dia) | Falcon 9 Block 5 - Amazon Leo (LF-06) | buena |  |
 | 2027-01 (sin dia) | Falcon 9 Block 5 - NROL-195 | buena |  |
 | 2027-01 (sin dia) | Falcon 9 Block 5 - Starlink Group 15-19 | buena |  |
