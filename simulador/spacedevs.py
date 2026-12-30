@@ -2,6 +2,7 @@
 import datetime as dt
 import json
 import re
+import time
 import urllib.request
 
 URL = 'https://ll.thespacedevs.com/2.3.0/launches/upcoming/?mode=detailed&format=json&limit=50&hide_recent_previous=true&net__lte={}'
@@ -10,8 +11,13 @@ URL = 'https://ll.thespacedevs.com/2.3.0/launches/upcoming/?mode=detailed&format
 def pedir(dias=14):
     f = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(days=dias)).strftime('%Y-%m-%dT%H:%M:%SZ')
     q = urllib.request.Request(URL.format(f), headers={'User-Agent': 'satfleet-trayectorias'})
-    with urllib.request.urlopen(q, timeout=60) as r:
-        return json.load(r)['results']
+    for i in range(3):
+        try:
+            with urllib.request.urlopen(q, timeout=60) as r: return json.load(r)['results']
+        except Exception as e:                                     # caida o cupo agotado: otro intento y, si no, hasta la proxima vuelta
+            print('Space Devs no responde:', e, flush=True)
+            if i < 2: time.sleep(45)
+    return None
 
 
 def segundos(s):

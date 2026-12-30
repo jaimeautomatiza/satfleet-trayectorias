@@ -1,0 +1,23 @@
+[
+ {"busca": "blacksky", "inc": 42.0, "_visto": "2025-267 y 2026-043 (los dos ultimos en el catalogo); antes fueron a 59"},
+ {"busca": "iqps|qps-sar", "inc": 42.0, "_visto": "6 vuelos seguidos de 2025"},
+ {"busca": "starshield|proliferated architecture|nrol-\\d+.*(batch|northrop grumman)", "base": "vandenberg", "inc": 70.0, "_visto": "GCAT: 2026-251 y 2026-255"},
+ {"busca": "yaogan[ -]?4[23]\\b", "inc": 35.0, "_visto": "5 vuelos de 2024"},
+ {"busca": "yaogan[ -]?40\\b", "inc": 86.0, "_visto": "3 vuelos"},
+ {"busca": "yaogan[ -]?50\\b", "inc": 142.0, "_visto": "2026-006 y 2026-051: va hacia el oeste"},
+ {"busca": "centispace", "inc": 55.0, "_visto": "2022-126, 2025-007 y 2026-060"},
+ {"busca": "qianfan|spacesail|thousand sails", "inc": 89.0, "_visto": "6 vuelos"},
+ {"busca": "rassvet", "inc": 82.3, "_visto": "2026-061"},
+ {"busca": "glonass", "inc": 64.8, "_visto": "6 vuelos, entre 64,3 y 65,3"},
+ {"busca": "\\beks\\b|tundra", "inc": 63.8, "_visto": "orbita tipo Tundra, inclinacion critica"},
+ {"busca": "molniya|meridian", "inc": 62.8, "_visto": "orbita tipo Molniya"},
+ {"busca": "\\bgps iii|navstar", "inc": 55.0, "_visto": "4 vuelos"},
+ {"busca": "galileo", "inc": 55.2, "_visto": "2024-079, 2024-167 y 2025-302"},
+ {"busca": "kineis", "inc": 98.0, "_visto": "5 vuelos"},
+ {"busca": "tianqi", "inc": 45.0, "_visto": "5 ultimos vuelos"},
+ {"busca": "bandwagon", "inc": 45.4, "_visto": "2024-066, 2024-247, 2025-081 y 2025-248"},
+ {"busca": "transporter|csg-?\\d|cosmo-skymed|kompsat", "inc": 97.6, "_visto": "heliosincronas"},
+ {"busca": "metop|sentinel-?[1235]", "inc": 98.6, "_visto": "heliosincronas"},
+ {"busca": "haven-?\\d|starliner|gaganyaan", "inc": 51.64, "_visto": "plano de la ISS"},
+ {"busca": "starlink group 31-", "inc": 30.5, "_visto": "GCAT: Starship 14 y 15 (2026-225 y 2026-256)"}
+]
