@@ -364,6 +364,28 @@
    "hash": "d4b448c6b69ba866",
    "image": "dff42a2e-f047-48d7-b260-3888d3a4fe33.jpg",
    "imageHash": "4aa642aa717ea7fb"
+  },
+  "0d7dd3ae-0750-49be-a6ef-db40fd6ec5a5": {
+   "name": "Falcon 9 Block 5 | Turkish Lunar Mission-1 (TLM-1)",
+   "net": "2027-04-30T00:00:00Z",
+   "aprox": true,
+   "rocket": "Falcon 9 Block 5",
+   "grade": "estimated",
+   "file": "0d7dd3ae-0750-49be-a6ef-db40fd6ec5a5.json",
+   "hash": "8f68d7cf64c55875",
+   "image": "0d7dd3ae-0750-49be-a6ef-db40fd6ec5a5.jpg",
+   "imageHash": "293fabcc5e7e6798"
+  },
+  "91f5f940-da5a-44de-a10a-b44c59066285": {
+   "name": "Vega-C | KOMPSAT-6 & PLATiNO 1",
+   "net": "2027-04-30T00:00:00Z",
+   "aprox": true,
+   "rocket": "Vega-C",
+   "grade": "rough",
+   "file": "91f5f940-da5a-44de-a10a-b44c59066285.json",
+   "hash": "85ac5b2112a078dc",
+   "image": "91f5f940-da5a-44de-a10a-b44c59066285.jpg",
+   "imageHash": "4847859d52a32da8"
   }
  },
  "missing": {
@@ -450,6 +472,22 @@
    "rocket": "Vikram-I",
    "reason": "no se sabe la inclinacion de la orbita",
    "sheet": false
+  },
+  "526b4a0f-f0c9-4a20-9066-e9fc8c79307b": {
+   "name": "Ariane 62 Block 2 | PLATO",
+   "net": "2027-04-30T00:00:00Z",
+   "aprox": true,
+   "rocket": "Ariane 62 Block 2",
+   "reason": "no se sabe la inclinacion de la orbita",
+   "sheet": false
+  },
+  "d89815f1-7cc8-4dad-b3c4-5db80a9f4c01": {
+   "name": "Falcon 9 Block 5 | Bandwagon 6 (Dedicated Mid-Inclination Rideshare)",
+   "net": "2027-04-30T00:00:00Z",
+   "aprox": true,
+   "rocket": "Falcon 9 Block 5",
+   "reason": "no se sabe la inclinacion de la orbita",
+   "sheet": true
   }
  }
 }

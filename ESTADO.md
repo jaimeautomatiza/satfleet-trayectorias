@@ -49,3 +49,7 @@ Lo escribe el robot. No hace falta tocarlo.
 | 2027-03 (sin dia) | New Glenn - Blue Moon Pathfinder | sin trayectoria | no se sabe la inclinacion de la orbita |
 | 2027-03 (sin dia) | Nova - AstroForge Autonomy-1 (Demo Flight) | sin trayectoria | no se sabe la inclinacion de la orbita |
 | 2027-03 (sin dia) | Vikram-I - NILA III & SCOPE | sin trayectoria | no se sabe la inclinacion de la orbita |
+| 2027-04 (sin dia) | Falcon 9 Block 5 - Turkish Lunar Mission-1 (TLM-1) | buena |  |
+| 2027-04 (sin dia) | Vega-C - KOMPSAT-6 & PLATiNO 1 | aproximada |  |
+| 2027-04 (sin dia) | Ariane 62 Block 2 - PLATO | sin trayectoria | no se sabe la inclinacion de la orbita |
+| 2027-04 (sin dia) | Falcon 9 Block 5 - Bandwagon 6 (Dedicated Mid-Inclination Rideshare) | sin trayectoria | no se sabe la inclinacion de la orbita |
