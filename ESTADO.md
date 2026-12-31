@@ -6,7 +6,7 @@ Lo escribe el robot. No hace falta tocarlo.
 
 | Fecha (UTC) | Vuelo | Trayectoria | Motivo |
 |---|---|---|---|
-| 2027-01-07 23:49 | Falcon 9 Block 5 - Amazon Leo (LF-05) | buena |  |
+| 2027-01-07 23:59 | Falcon 9 Block 5 - Amazon Leo (LF-05) | buena |  |
 | 2027-01-08 23:02 | Falcon 9 Block 5 - USSF-494 | buena |  |
 | 2027-01-10 02:45 | Falcon 9 Block 5 - USSF-xxx ("R-10") | buena |  |
 | 2027-01-10 23:00 | H3-30 - IGS Optical Time Diversification 1 | sin trayectoria | no se sabe la inclinacion de la orbita |
