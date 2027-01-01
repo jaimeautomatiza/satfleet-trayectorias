@@ -40,7 +40,7 @@ Lo escribe el robot. No hace falta tocarlo.
 | 2027-03 (sin dia) | Falcon 9 Block 5 - Haven-1 | buena |  |
 | 2027-03 (sin dia) | Falcon 9 Block 5 - Nova-C IM-3 | buena |  |
 | 2027-03 (sin dia) | Falcon 9 Block 5 - WSF-M2 & BLAZE-2 (USSF-178) | buena |  |
-| 2027-03 (sin dia) | LVM-3 - Gaganyaan-1 | aproximada |  |
+| 2027-03 (sin dia) | LVM-3 - Gaganyaan G1 | aproximada |  |
 | 2027-03 (sin dia) | New Glenn - BlueBird 17-19 (Block 2 #12-14) | buena |  |
 | 2027-03 (sin dia) | PSLV-XL - EOS-10 (Oceansat-3A) | aproximada |  |
 | 2027-03 (sin dia) | PSLV-XL - TDS-01 | aproximada |  |

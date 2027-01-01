@@ -311,7 +311,7 @@
    "imageHash": "bf7813f5458f0469"
   },
   "dfac5ab7-7017-454f-b6cf-eeed277a97b5": {
-   "name": "LVM-3 | Gaganyaan-1",
+   "name": "LVM-3 | Gaganyaan G1",
    "net": "2027-03-31T00:00:00Z",
    "aprox": true,
    "rocket": "Launch Vehicle Mark-3 (GSLV Mk III)",
@@ -319,7 +319,7 @@
    "file": "dfac5ab7-7017-454f-b6cf-eeed277a97b5.json",
    "hash": "b794abffad3207ac",
    "image": "dfac5ab7-7017-454f-b6cf-eeed277a97b5.jpg",
-   "imageHash": "f73d6d96cebfafd7"
+   "imageHash": "c78ab739794be06f"
   },
   "f0460950-3cb6-4889-8cbe-707f063d0565": {
    "name": "New Glenn | BlueBird 17-19 (Block 2 #12-14)",
@@ -442,7 +442,7 @@
    "sheet": false
   },
   "dfac5ab7-7017-454f-b6cf-eeed277a97b5": {
-   "name": "LVM-3 | Gaganyaan-1",
+   "name": "LVM-3 | Gaganyaan G1",
    "net": "2027-03-31T00:00:00Z",
    "aprox": true,
    "rocket": "Launch Vehicle Mark-3 (GSLV Mk III)",
